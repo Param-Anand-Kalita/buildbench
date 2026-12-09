@@ -1,0 +1,441 @@
+scenario,prices,run,ms
+"upgraded planBuilds, budget 60000",real,1,0.0161
+"upgraded planBuilds, budget 60000",real,2,0.0154
+"upgraded planBuilds, budget 60000",real,3,0.0146
+"upgraded planBuilds, budget 60000",real,4,0.015
+"upgraded planBuilds, budget 60000",real,5,0.0159
+"upgraded planBuilds, budget 60000",real,6,0.016
+"upgraded planBuilds, budget 60000",real,7,0.014
+"upgraded planBuilds, budget 60000",real,8,0.0148
+"upgraded planBuilds, budget 60000",real,9,0.0146
+"upgraded planBuilds, budget 60000",real,10,0.0138
+"upgraded planBuilds, budget 60000",real,11,0.0148
+"upgraded planBuilds, budget 60000",real,12,0.0149
+"upgraded planBuilds, budget 60000",real,13,0.0159
+"upgraded planBuilds, budget 60000",real,14,0.017
+"upgraded planBuilds, budget 60000",real,15,0.0154
+"upgraded planBuilds, budget 60000",real,16,0.0139
+"upgraded planBuilds, budget 60000",real,17,0.0141
+"upgraded planBuilds, budget 60000",real,18,0.0138
+"upgraded planBuilds, budget 60000",real,19,0.0138
+"upgraded planBuilds, budget 60000",real,20,0.0152
+"upgraded planBuilds, budget 60000",real,21,0.0137
+"upgraded planBuilds, budget 60000",real,22,0.014
+"upgraded planBuilds, budget 60000",real,23,0.0337
+"upgraded planBuilds, budget 60000",real,24,0.0143
+"upgraded planBuilds, budget 60000",real,25,0.0137
+"upgraded planBuilds, budget 60000",real,26,0.014
+"upgraded planBuilds, budget 60000",real,27,0.0155
+"upgraded planBuilds, budget 60000",real,28,0.0137
+"upgraded planBuilds, budget 60000",real,29,0.014
+"upgraded planBuilds, budget 60000",real,30,0.0139
+"upgraded planBuilds, budget 60000",real,31,0.0136
+"upgraded planBuilds, budget 60000",real,32,0.0136
+"upgraded planBuilds, budget 60000",real,33,0.0138
+"upgraded planBuilds, budget 60000",real,34,0.0158
+"upgraded planBuilds, budget 60000",real,35,0.0139
+"upgraded planBuilds, budget 60000",real,36,0.014
+"upgraded planBuilds, budget 60000",real,37,0.0135
+"upgraded planBuilds, budget 60000",real,38,0.0136
+"upgraded planBuilds, budget 60000",real,39,0.0138
+"upgraded planBuilds, budget 60000",real,40,0.0144
+"upgraded planBuilds, budget 60000",real,41,0.0148
+"upgraded planBuilds, budget 60000",real,42,0.0141
+"upgraded planBuilds, budget 60000",real,43,0.0136
+"upgraded planBuilds, budget 60000",real,44,0.0132
+"upgraded planBuilds, budget 60000",real,45,0.0143
+"upgraded planBuilds, budget 60000",real,46,0.0131
+"upgraded planBuilds, budget 60000",real,47,0.0134
+"upgraded planBuilds, budget 60000",real,48,0.0162
+"upgraded planBuilds, budget 60000",real,49,0.014
+"upgraded planBuilds, budget 60000",real,50,0.0135
+"upgraded planBuilds, budget 75000",real,1,0.2075
+"upgraded planBuilds, budget 75000",real,2,0.1028
+"upgraded planBuilds, budget 75000",real,3,0.1117
+"upgraded planBuilds, budget 75000",real,4,0.0984
+"upgraded planBuilds, budget 75000",real,5,0.1011
+"upgraded planBuilds, budget 75000",real,6,0.1018
+"upgraded planBuilds, budget 75000",real,7,0.099
+"upgraded planBuilds, budget 75000",real,8,0.097
+"upgraded planBuilds, budget 75000",real,9,0.0996
+"upgraded planBuilds, budget 75000",real,10,0.1018
+"upgraded planBuilds, budget 75000",real,11,0.099
+"upgraded planBuilds, budget 75000",real,12,0.097
+"upgraded planBuilds, budget 75000",real,13,0.0999
+"upgraded planBuilds, budget 75000",real,14,0.0966
+"upgraded planBuilds, budget 75000",real,15,0.0998
+"upgraded planBuilds, budget 75000",real,16,0.0993
+"upgraded planBuilds, budget 75000",real,17,0.101
+"upgraded planBuilds, budget 75000",real,18,0.0998
+"upgraded planBuilds, budget 75000",real,19,0.0988
+"upgraded planBuilds, budget 75000",real,20,0.1001
+"upgraded planBuilds, budget 75000",real,21,0.0973
+"upgraded planBuilds, budget 75000",real,22,0.1008
+"upgraded planBuilds, budget 75000",real,23,0.1072
+"upgraded planBuilds, budget 75000",real,24,0.1014
+"upgraded planBuilds, budget 75000",real,25,0.1004
+"upgraded planBuilds, budget 75000",real,26,0.0995
+"upgraded planBuilds, budget 75000",real,27,0.0983
+"upgraded planBuilds, budget 75000",real,28,0.1005
+"upgraded planBuilds, budget 75000",real,29,0.0967
+"upgraded planBuilds, budget 75000",real,30,0.1002
+"upgraded planBuilds, budget 75000",real,31,0.0992
+"upgraded planBuilds, budget 75000",real,32,0.0992
+"upgraded planBuilds, budget 75000",real,33,0.0999
+"upgraded planBuilds, budget 75000",real,34,0.099
+"upgraded planBuilds, budget 75000",real,35,0.0979
+"upgraded planBuilds, budget 75000",real,36,0.0979
+"upgraded planBuilds, budget 75000",real,37,0.1015
+"upgraded planBuilds, budget 75000",real,38,0.0986
+"upgraded planBuilds, budget 75000",real,39,0.0976
+"upgraded planBuilds, budget 75000",real,40,0.0968
+"upgraded planBuilds, budget 75000",real,41,0.099
+"upgraded planBuilds, budget 75000",real,42,0.0994
+"upgraded planBuilds, budget 75000",real,43,0.1082
+"upgraded planBuilds, budget 75000",real,44,0.0985
+"upgraded planBuilds, budget 75000",real,45,0.1007
+"upgraded planBuilds, budget 75000",real,46,0.0985
+"upgraded planBuilds, budget 75000",real,47,0.1002
+"upgraded planBuilds, budget 75000",real,48,0.0998
+"upgraded planBuilds, budget 75000",real,49,0.1014
+"upgraded planBuilds, budget 75000",real,50,0.097
+"upgraded planBuilds, budget 100000",real,1,0.9331
+"upgraded planBuilds, budget 100000",real,2,0.9142
+"upgraded planBuilds, budget 100000",real,3,0.8835
+"upgraded planBuilds, budget 100000",real,4,0.8679
+"upgraded planBuilds, budget 100000",real,5,0.8569
+"upgraded planBuilds, budget 100000",real,6,0.8499
+"upgraded planBuilds, budget 100000",real,7,0.8585
+"upgraded planBuilds, budget 100000",real,8,0.8433
+"upgraded planBuilds, budget 100000",real,9,0.8411
+"upgraded planBuilds, budget 100000",real,10,0.8857
+"upgraded planBuilds, budget 100000",real,11,1.2471
+"upgraded planBuilds, budget 100000",real,12,1.1687
+"upgraded planBuilds, budget 100000",real,13,2.2467
+"upgraded planBuilds, budget 100000",real,14,0.7009
+"upgraded planBuilds, budget 100000",real,15,0.765
+"upgraded planBuilds, budget 100000",real,16,0.7011
+"upgraded planBuilds, budget 100000",real,17,0.7988
+"upgraded planBuilds, budget 100000",real,18,0.7012
+"upgraded planBuilds, budget 100000",real,19,0.6828
+"upgraded planBuilds, budget 100000",real,20,0.6793
+"upgraded planBuilds, budget 100000",real,21,0.6915
+"upgraded planBuilds, budget 100000",real,22,0.6888
+"upgraded planBuilds, budget 100000",real,23,0.6961
+"upgraded planBuilds, budget 100000",real,24,0.6782
+"upgraded planBuilds, budget 100000",real,25,0.6831
+"upgraded planBuilds, budget 100000",real,26,0.6828
+"upgraded planBuilds, budget 100000",real,27,0.6888
+"upgraded planBuilds, budget 100000",real,28,0.6768
+"upgraded planBuilds, budget 100000",real,29,0.6848
+"upgraded planBuilds, budget 100000",real,30,0.6867
+"upgraded planBuilds, budget 100000",real,31,1.6572
+"upgraded planBuilds, budget 100000",real,32,1.2093
+"upgraded planBuilds, budget 100000",real,33,0.7202
+"upgraded planBuilds, budget 100000",real,34,0.7644
+"upgraded planBuilds, budget 100000",real,35,0.6585
+"upgraded planBuilds, budget 100000",real,36,0.6303
+"upgraded planBuilds, budget 100000",real,37,0.6361
+"upgraded planBuilds, budget 100000",real,38,0.6453
+"upgraded planBuilds, budget 100000",real,39,0.6338
+"upgraded planBuilds, budget 100000",real,40,0.6929
+"upgraded planBuilds, budget 100000",real,41,0.695
+"upgraded planBuilds, budget 100000",real,42,0.6721
+"upgraded planBuilds, budget 100000",real,43,0.6992
+"upgraded planBuilds, budget 100000",real,44,0.7066
+"upgraded planBuilds, budget 100000",real,45,0.6822
+"upgraded planBuilds, budget 100000",real,46,0.6885
+"upgraded planBuilds, budget 100000",real,47,0.6846
+"upgraded planBuilds, budget 100000",real,48,0.69
+"upgraded planBuilds, budget 100000",real,49,0.6692
+"upgraded planBuilds, budget 100000",real,50,0.6811
+"upgraded planBuilds, budget 150000",real,1,2.9517
+"upgraded planBuilds, budget 150000",real,2,2.9188
+"upgraded planBuilds, budget 150000",real,3,3.8543
+"upgraded planBuilds, budget 150000",real,4,4.746
+"upgraded planBuilds, budget 150000",real,5,3.8993
+"upgraded planBuilds, budget 150000",real,6,3.8471
+"upgraded planBuilds, budget 150000",real,7,4.0432
+"upgraded planBuilds, budget 150000",real,8,4.3722
+"upgraded planBuilds, budget 150000",real,9,4.7764
+"upgraded planBuilds, budget 150000",real,10,3.5553
+"upgraded planBuilds, budget 150000",real,11,3.4477
+"upgraded planBuilds, budget 150000",real,12,5.2432
+"upgraded planBuilds, budget 150000",real,13,3.7853
+"upgraded planBuilds, budget 150000",real,14,3.8255
+"upgraded planBuilds, budget 150000",real,15,3.2971
+"upgraded planBuilds, budget 150000",real,16,4.0764
+"upgraded planBuilds, budget 150000",real,17,3.1801
+"upgraded planBuilds, budget 150000",real,18,2.9494
+"upgraded planBuilds, budget 150000",real,19,4.0638
+"upgraded planBuilds, budget 150000",real,20,3.9852
+"upgraded planBuilds, budget 150000",real,21,4.2802
+"upgraded planBuilds, budget 150000",real,22,3.012
+"upgraded planBuilds, budget 150000",real,23,3.0934
+"upgraded planBuilds, budget 150000",real,24,3.0846
+"upgraded planBuilds, budget 150000",real,25,2.9915
+"upgraded planBuilds, budget 150000",real,26,4.6495
+"upgraded planBuilds, budget 150000",real,27,2.9636
+"upgraded planBuilds, budget 150000",real,28,4.1405
+"upgraded planBuilds, budget 150000",real,29,2.9969
+"upgraded planBuilds, budget 150000",real,30,3.3577
+"upgraded planBuilds, budget 150000",real,31,3.7173
+"upgraded planBuilds, budget 150000",real,32,2.7819
+"upgraded planBuilds, budget 150000",real,33,3.1647
+"upgraded planBuilds, budget 150000",real,34,3.0045
+"upgraded planBuilds, budget 150000",real,35,2.9123
+"upgraded planBuilds, budget 150000",real,36,4.8002
+"upgraded planBuilds, budget 150000",real,37,4.8852
+"upgraded planBuilds, budget 150000",real,38,4.271
+"upgraded planBuilds, budget 150000",real,39,3.0444
+"upgraded planBuilds, budget 150000",real,40,5.8358
+"upgraded planBuilds, budget 150000",real,41,4.5002
+"upgraded planBuilds, budget 150000",real,42,2.8836
+"upgraded planBuilds, budget 150000",real,43,2.9422
+"upgraded planBuilds, budget 150000",real,44,5.1605
+"upgraded planBuilds, budget 150000",real,45,4.7403
+"upgraded planBuilds, budget 150000",real,46,3.9361
+"upgraded planBuilds, budget 150000",real,47,5.6093
+"upgraded planBuilds, budget 150000",real,48,2.9998
+"upgraded planBuilds, budget 150000",real,49,3.4087
+"upgraded planBuilds, budget 150000",real,50,3.0045
+"upgraded planBuilds, budget 200000",real,1,6.2264
+"upgraded planBuilds, budget 200000",real,2,5.0343
+"upgraded planBuilds, budget 200000",real,3,5.2084
+"upgraded planBuilds, budget 200000",real,4,6.2094
+"upgraded planBuilds, budget 200000",real,5,6.9558
+"upgraded planBuilds, budget 200000",real,6,5.0557
+"upgraded planBuilds, budget 200000",real,7,7.5883
+"upgraded planBuilds, budget 200000",real,8,6.7695
+"upgraded planBuilds, budget 200000",real,9,7.3309
+"upgraded planBuilds, budget 200000",real,10,8.5357
+"upgraded planBuilds, budget 200000",real,11,7.6452
+"upgraded planBuilds, budget 200000",real,12,5.4622
+"upgraded planBuilds, budget 200000",real,13,5.0574
+"upgraded planBuilds, budget 200000",real,14,6.2509
+"upgraded planBuilds, budget 200000",real,15,5.4072
+"upgraded planBuilds, budget 200000",real,16,6.3187
+"upgraded planBuilds, budget 200000",real,17,6.5224
+"upgraded planBuilds, budget 200000",real,18,5.1915
+"upgraded planBuilds, budget 200000",real,19,6.71
+"upgraded planBuilds, budget 200000",real,20,6.1621
+"upgraded planBuilds, budget 200000",real,21,6.4761
+"upgraded planBuilds, budget 200000",real,22,5.4256
+"upgraded planBuilds, budget 200000",real,23,5.9926
+"upgraded planBuilds, budget 200000",real,24,5.8241
+"upgraded planBuilds, budget 200000",real,25,6.6133
+"upgraded planBuilds, budget 200000",real,26,5.6661
+"upgraded planBuilds, budget 200000",real,27,6.2598
+"upgraded planBuilds, budget 200000",real,28,6.7581
+"upgraded planBuilds, budget 200000",real,29,5.8517
+"upgraded planBuilds, budget 200000",real,30,7.412
+"upgraded planBuilds, budget 200000",real,31,6.1864
+"upgraded planBuilds, budget 200000",real,32,6.8185
+"upgraded planBuilds, budget 200000",real,33,6.5327
+"upgraded planBuilds, budget 200000",real,34,6.4097
+"upgraded planBuilds, budget 200000",real,35,6.0716
+"upgraded planBuilds, budget 200000",real,36,6.6223
+"upgraded planBuilds, budget 200000",real,37,5.262
+"upgraded planBuilds, budget 200000",real,38,7.4975
+"upgraded planBuilds, budget 200000",real,39,6.3785
+"upgraded planBuilds, budget 200000",real,40,5.1208
+"upgraded planBuilds, budget 200000",real,41,6.4436
+"upgraded planBuilds, budget 200000",real,42,5.2682
+"upgraded planBuilds, budget 200000",real,43,6.2928
+"upgraded planBuilds, budget 200000",real,44,7.122
+"upgraded planBuilds, budget 200000",real,45,5.2351
+"upgraded planBuilds, budget 200000",real,46,5.0648
+"upgraded planBuilds, budget 200000",real,47,8.4464
+"upgraded planBuilds, budget 200000",real,48,6.8849
+"upgraded planBuilds, budget 200000",real,49,10.2883
+"upgraded planBuilds, budget 200000",real,50,9.7727
+"upgraded planBuilds, budget 300000",real,1,6.3742
+"upgraded planBuilds, budget 300000",real,2,6.902
+"upgraded planBuilds, budget 300000",real,3,7.0695
+"upgraded planBuilds, budget 300000",real,4,7.9028
+"upgraded planBuilds, budget 300000",real,5,5.9664
+"upgraded planBuilds, budget 300000",real,6,7.9879
+"upgraded planBuilds, budget 300000",real,7,5.5206
+"upgraded planBuilds, budget 300000",real,8,5.4876
+"upgraded planBuilds, budget 300000",real,9,7.6656
+"upgraded planBuilds, budget 300000",real,10,5.1475
+"upgraded planBuilds, budget 300000",real,11,5.2211
+"upgraded planBuilds, budget 300000",real,12,6.2647
+"upgraded planBuilds, budget 300000",real,13,6.296
+"upgraded planBuilds, budget 300000",real,14,8.3023
+"upgraded planBuilds, budget 300000",real,15,8.1351
+"upgraded planBuilds, budget 300000",real,16,5.9809
+"upgraded planBuilds, budget 300000",real,17,7.6179
+"upgraded planBuilds, budget 300000",real,18,7.3258
+"upgraded planBuilds, budget 300000",real,19,7.9643
+"upgraded planBuilds, budget 300000",real,20,8.5503
+"upgraded planBuilds, budget 300000",real,21,8.4705
+"upgraded planBuilds, budget 300000",real,22,6.908
+"upgraded planBuilds, budget 300000",real,23,7.1617
+"upgraded planBuilds, budget 300000",real,24,5.5411
+"upgraded planBuilds, budget 300000",real,25,6.6219
+"upgraded planBuilds, budget 300000",real,26,8.4984
+"upgraded planBuilds, budget 300000",real,27,6.9627
+"upgraded planBuilds, budget 300000",real,28,8.2526
+"upgraded planBuilds, budget 300000",real,29,5.5538
+"upgraded planBuilds, budget 300000",real,30,7.9186
+"upgraded planBuilds, budget 300000",real,31,5.1894
+"upgraded planBuilds, budget 300000",real,32,5.2864
+"upgraded planBuilds, budget 300000",real,33,6.646
+"upgraded planBuilds, budget 300000",real,34,5.1621
+"upgraded planBuilds, budget 300000",real,35,6.5762
+"upgraded planBuilds, budget 300000",real,36,6.8583
+"upgraded planBuilds, budget 300000",real,37,5.3007
+"upgraded planBuilds, budget 300000",real,38,6.6662
+"upgraded planBuilds, budget 300000",real,39,5.41
+"upgraded planBuilds, budget 300000",real,40,6.8367
+"upgraded planBuilds, budget 300000",real,41,6.6373
+"upgraded planBuilds, budget 300000",real,42,5.2808
+"upgraded planBuilds, budget 300000",real,43,5.2704
+"upgraded planBuilds, budget 300000",real,44,6.7437
+"upgraded planBuilds, budget 300000",real,45,5.3092
+"upgraded planBuilds, budget 300000",real,46,8.0829
+"upgraded planBuilds, budget 300000",real,47,5.4846
+"upgraded planBuilds, budget 300000",real,48,6.1581
+"upgraded planBuilds, budget 300000",real,49,8.6594
+"upgraded planBuilds, budget 300000",real,50,7.4169
+"upgraded planBuilds, budget unlimited",real,1,8.5555
+"upgraded planBuilds, budget unlimited",real,2,5.819
+"upgraded planBuilds, budget unlimited",real,3,6.5219
+"upgraded planBuilds, budget unlimited",real,4,8.1916
+"upgraded planBuilds, budget unlimited",real,5,7.9997
+"upgraded planBuilds, budget unlimited",real,6,6.1016
+"upgraded planBuilds, budget unlimited",real,7,5.8739
+"upgraded planBuilds, budget unlimited",real,8,6.4506
+"upgraded planBuilds, budget unlimited",real,9,5.792
+"upgraded planBuilds, budget unlimited",real,10,6.8719
+"upgraded planBuilds, budget unlimited",real,11,7.2045
+"upgraded planBuilds, budget unlimited",real,12,5.6318
+"upgraded planBuilds, budget unlimited",real,13,6.5406
+"upgraded planBuilds, budget unlimited",real,14,6.9864
+"upgraded planBuilds, budget unlimited",real,15,9.1202
+"upgraded planBuilds, budget unlimited",real,16,5.815
+"upgraded planBuilds, budget unlimited",real,17,5.608
+"upgraded planBuilds, budget unlimited",real,18,7.0702
+"upgraded planBuilds, budget unlimited",real,19,5.7082
+"upgraded planBuilds, budget unlimited",real,20,6.7285
+"upgraded planBuilds, budget unlimited",real,21,8.2624
+"upgraded planBuilds, budget unlimited",real,22,6.4343
+"upgraded planBuilds, budget unlimited",real,23,7.3435
+"upgraded planBuilds, budget unlimited",real,24,5.6435
+"upgraded planBuilds, budget unlimited",real,25,10.3899
+"upgraded planBuilds, budget unlimited",real,26,7.3565
+"upgraded planBuilds, budget unlimited",real,27,8.0957
+"upgraded planBuilds, budget unlimited",real,28,5.8416
+"upgraded planBuilds, budget unlimited",real,29,6.6773
+"upgraded planBuilds, budget unlimited",real,30,8.3127
+"upgraded planBuilds, budget unlimited",real,31,6.5523
+"upgraded planBuilds, budget unlimited",real,32,9.2289
+"upgraded planBuilds, budget unlimited",real,33,7.4668
+"upgraded planBuilds, budget unlimited",real,34,7.3909
+"upgraded planBuilds, budget unlimited",real,35,7.0193
+"upgraded planBuilds, budget unlimited",real,36,6.0257
+"upgraded planBuilds, budget unlimited",real,37,7.8514
+"upgraded planBuilds, budget unlimited",real,38,6.7591
+"upgraded planBuilds, budget unlimited",real,39,7.583
+"upgraded planBuilds, budget unlimited",real,40,7.1935
+"upgraded planBuilds, budget unlimited",real,41,6.6595
+"upgraded planBuilds, budget unlimited",real,42,5.7201
+"upgraded planBuilds, budget unlimited",real,43,5.8234
+"upgraded planBuilds, budget unlimited",real,44,7.4864
+"upgraded planBuilds, budget unlimited",real,45,6.825
+"upgraded planBuilds, budget unlimited",real,46,7.1748
+"upgraded planBuilds, budget unlimited",real,47,7.5907
+"upgraded planBuilds, budget unlimited",real,48,7.25
+"upgraded planBuilds, budget unlimited",real,49,8.2045
+"upgraded planBuilds, budget unlimited",real,50,7.1597
+"original planBuilds, budget 60000",real (2026-10-29),1,0.0603
+"original planBuilds, budget 60000",real (2026-10-29),2,0.1633
+"original planBuilds, budget 60000",real (2026-10-29),3,0.0437
+"original planBuilds, budget 60000",real (2026-10-29),4,0.0259
+"original planBuilds, budget 60000",real (2026-10-29),5,0.0215
+"original planBuilds, budget 60000",real (2026-10-29),6,0.0229
+"original planBuilds, budget 60000",real (2026-10-29),7,0.0227
+"original planBuilds, budget 60000",real (2026-10-29),8,0.0213
+"original planBuilds, budget 60000",real (2026-10-29),9,0.0211
+"original planBuilds, budget 60000",real (2026-10-29),10,0.0842
+"original planBuilds, budget 60000",real (2026-10-29),11,0.3143
+"original planBuilds, budget 60000",real (2026-10-29),12,0.1272
+"original planBuilds, budget 60000",real (2026-10-29),13,0.1641
+"original planBuilds, budget 60000",real (2026-10-29),14,0.1046
+"original planBuilds, budget 60000",real (2026-10-29),15,0.0567
+"original planBuilds, budget 60000",real (2026-10-29),16,0.0236
+"original planBuilds, budget 60000",real (2026-10-29),17,0.0215
+"original planBuilds, budget 60000",real (2026-10-29),18,0.4462
+"original planBuilds, budget 60000",real (2026-10-29),19,0.0246
+"original planBuilds, budget 60000",real (2026-10-29),20,0.0253
+"original planBuilds, budget 60000",real (2026-10-29),21,0.0259
+"original planBuilds, budget 60000",real (2026-10-29),22,0.0284
+"original planBuilds, budget 60000",real (2026-10-29),23,0.0244
+"original planBuilds, budget 60000",real (2026-10-29),24,0.0251
+"original planBuilds, budget 60000",real (2026-10-29),25,0.025
+"original planBuilds, budget 60000",real (2026-10-29),26,0.0238
+"original planBuilds, budget 60000",real (2026-10-29),27,0.0219
+"original planBuilds, budget 60000",real (2026-10-29),28,0.033
+"original planBuilds, budget 60000",real (2026-10-29),29,0.0213
+"original planBuilds, budget 60000",real (2026-10-29),30,0.0205
+"original planBuilds, budget 60000",real (2026-10-29),31,0.0207
+"original planBuilds, budget 60000",real (2026-10-29),32,0.0601
+"original planBuilds, budget 60000",real (2026-10-29),33,0.0205
+"original planBuilds, budget 60000",real (2026-10-29),34,0.0215
+"original planBuilds, budget 60000",real (2026-10-29),35,0.0194
+"original planBuilds, budget 60000",real (2026-10-29),36,0.0198
+"original planBuilds, budget 60000",real (2026-10-29),37,0.0221
+"original planBuilds, budget 60000",real (2026-10-29),38,0.0468
+"original planBuilds, budget 60000",real (2026-10-29),39,0.0203
+"original planBuilds, budget 60000",real (2026-10-29),40,0.0195
+"original planBuilds, budget 60000",real (2026-10-29),41,0.0193
+"original planBuilds, budget 60000",real (2026-10-29),42,0.0191
+"original planBuilds, budget 60000",real (2026-10-29),43,0.0194
+"original planBuilds, budget 60000",real (2026-10-29),44,0.0192
+"original planBuilds, budget 60000",real (2026-10-29),45,0.0238
+"original planBuilds, budget 60000",real (2026-10-29),46,0.0239
+"original planBuilds, budget 60000",real (2026-10-29),47,0.0226
+"original planBuilds, budget 60000",real (2026-10-29),48,0.02
+"original planBuilds, budget 60000",real (2026-10-29),49,0.019
+"original planBuilds, budget 60000",real (2026-10-29),50,0.0191
+"upgraded searchBuilds, all 60 products, rules only",none,1,141.6669
+"upgraded searchBuilds, all 60 products, rules only",none,2,109.2878
+"upgraded searchBuilds, all 60 products, rules only",none,3,108.6334
+"upgraded searchBuilds, all 60 products, rules only",none,4,107.3611
+"upgraded searchBuilds, all 60 products, rules only",none,5,119.5397
+"upgraded searchBuilds, all 60 products, rules only",none,6,110.037
+"upgraded searchBuilds, all 60 products, rules only",none,7,111.2607
+"upgraded searchBuilds, all 60 products, rules only",none,8,119.3277
+"upgraded searchBuilds, all 60 products, rules only",none,9,135.5906
+"upgraded searchBuilds, all 60 products, rules only",none,10,111.1456
+"upgraded searchBuilds, all 60 products, rules only",none,11,104.644
+"upgraded searchBuilds, all 60 products, rules only",none,12,113.3205
+"upgraded searchBuilds, all 60 products, rules only",none,13,117.2464
+"upgraded searchBuilds, all 60 products, rules only",none,14,106.8653
+"upgraded searchBuilds, all 60 products, rules only",none,15,113.5636
+"upgraded searchBuilds, all 60 products, rules only",none,16,103.8531
+"upgraded searchBuilds, all 60 products, rules only",none,17,102.6841
+"upgraded searchBuilds, all 60 products, rules only",none,18,122.3719
+"upgraded searchBuilds, all 60 products, rules only",none,19,111.4208
+"upgraded searchBuilds, all 60 products, rules only",none,20,109.082
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,1,215.7858
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,2,223.0464
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,3,203.8681
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,4,214.1625
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,5,234.8856
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,6,255.6715
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,7,206.0772
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,8,209.3039
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,9,223.363
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,10,241.3563
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,11,239.1312
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,12,218.6566
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,13,233.7643
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,14,218.7893
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,15,218.6301
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,16,212.1603
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,17,218.8012
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,18,222.2797
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,19,211.4034
+"upgraded planBuilds, all 60 priced, unlimited budget",SYNTHETIC,20,227.4464

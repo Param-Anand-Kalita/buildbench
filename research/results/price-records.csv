@@ -1,0 +1,61 @@
+category,id,product,status,reason,variant,observations,min_inr,median_inr,max_inr,unusually_high,rejected_listings
+Motherboard,asus-rog-strix-b650-a-gaming-wifi,ASUS ROG STRIX B650-A GAMING WIFI,unverified,out-of-stock-only,,0,,,,,1
+Motherboard,asus-rog-strix-b650e-i-gaming-wifi,ASUS ROG STRIX B650E-I GAMING WIFI,unverified,not-listed,,0,,,,,1
+Motherboard,asus-rog-maximus-z790-extreme,ASUS ROG MAXIMUS Z790 EXTREME,unverified,out-of-stock-only,,0,,,,,1
+Motherboard,msi-mag-b550-tomahawk,MSI MAG B550 TOMAHAWK,unverified,variant-ambiguous,,0,,,,,9
+Motherboard,msi-pro-b760m-a-wifi-ddr4,MSI PRO B760M-A WIFI DDR4,verified,,,3,15190,15200,16740,,0
+Motherboard,asus-prime-b550m-k-argb,ASUS PRIME B550M-K ARGB,verified,,,2,7938,8369,8800,,4
+Motherboard,asus-prime-b650m-a-wifi-ii,ASUS PRIME B650M-A WIFI II,verified,,,1,15600,15600,15600,,5
+Motherboard,asus-prime-h610m-cs-d4,ASUS PRIME H610M-CS D4,verified,,,3,6050,6249,6386,,3
+Motherboard,asus-prime-b760m-k,ASUS PRIME B760M-K,verified,,,2,8432,9216,10000,,3
+Motherboard,asus-prime-b860m-k-csm,ASUS PRIME B860M-K-CSM,verified,,,1,11900,11900,11900,,0
+CPU,amd-ryzen-5-7600,AMD Ryzen™ 5 7600,unverified,out-of-stock-only,,0,,,,,4
+CPU,amd-ryzen-5-5600x,AMD Ryzen™ 5 5600X,verified,,,3,14384,14550,14800,,4
+CPU,intel-core-i5-13400f,Intel Core™ i5-13400F,unverified,out-of-stock-only,,0,,,,,4
+CPU,amd-ryzen-5-5600,AMD Ryzen™ 5 5600,verified,,,4,12889,13110,13200,,1
+CPU,amd-ryzen-5-5600g,AMD Ryzen™ 5 5600G,verified,,,2,19220,19860,20500,,1
+CPU,amd-ryzen-5-7500f,AMD Ryzen™ 5 7500F,verified,,,3,14980,14989,15217,,0
+CPU,amd-ryzen-5-9600x,AMD Ryzen™ 5 9600X,verified,,,3,19000,19690,19840,,0
+CPU,intel-core-i3-12100f,Intel Core™ i3-12100F,verified,,,3,10489,10570,10571,,1
+CPU,intel-core-i5-12400f,Intel Core™ i5-12400F,verified,,,3,14260,14300,14490,,0
+CPU,intel-core-ultra-5-225f,Intel Core™ Ultra 5 225F,verified,,,3,13150,13389,13640,,0
+RAM kit,corsair-cmk16gx4m2b3200c16,Corsair VENGEANCE® LPX 16GB (2 x 8GB) DDR4 DRAM 3200MHz C16 Memory Kit - Black (CMK16GX4M2B3200C16),unverified,not-listed,,0,,,,,1
+RAM kit,corsair-cmk32gx5m2b6000c30,Corsair VENGEANCE® 32GB (2x16GB) DDR5 DRAM Up To 6000MT/s CL30 Memory Kit - Black (CMK32GX5M2B6000C30),unverified,not-listed,,0,,,,,3
+RAM kit,corsair-cmk16gx4m1e3200c16,Corsair VENGEANCE® LPX 16GB (1 x 16GB) DDR4 DRAM 3200MHz C16 Memory Kit - Black (CMK16GX4M1E3200C16),verified,,,1,12940,12940,12940,,0
+RAM kit,corsair-cmk16gx5m1e6000z36,Corsair VENGEANCE® 16GB (1x16GB) DDR5 DRAM 6000MT/s CL36 AMD EXPO & Intel XMP Memory Kit (CMK16GX5M1E6000Z36),verified,,,2,28419,28704,28989,,0
+RAM kit,kingston-kf432c16bb-8,Kingston FURY 8GB DDR4-3200 CL16 DIMM (KF432C16BB/8),unverified,out-of-stock-only,,0,,,,,5
+RAM kit,crucial-ct8g4dfra32a,Crucial 8GB DDR4-3200 UDIMM (CT8G4DFRA32A),unverified,out-of-stock-only,,0,,,,,1
+RAM kit,kingston-kf556c40bb-16,Kingston FURY 16GB DDR5-5600 CL40 DIMM (KF556C40BB-16),verified,,,1,30668,30668,30668,,7
+RAM kit,gskill-f4-3200c16s-16gvk,G.Skill Ripjaws V 16GB (1x16GB) DDR4-3200 CL16 (F4-3200C16S-16GVK),verified,,,1,12300,12300,12300,,2
+RAM kit,gskill-f5-6000j3038f16gx2-fx5,G.Skill Flare X5 32GB (2x16GB) DDR5-6000 CL30 (F5-6000J3038F16GX2-FX5),unverified,out-of-stock-only,,0,,,,,16
+RAM kit,crucial-ct16g56c46u5,Crucial 16GB DDR5-5600 UDIMM (CT16G56C46U5),unverified,out-of-stock-only,,0,,,,,1
+Case,nzxt-h5-flow-2024,NZXT H5 Flow (2024),verified,,"White, CC-H52FW-01",2,7270,7275,7280,,21
+Case,cooler-master-masterbox-q300l,Cooler Master MasterBox Q300L Mini Tower PC Case,unverified,different-model,,0,,,,,4
+Case,fractal-design-define-7,Fractal Design Define 7,verified,,"Black Solid, FD-C-DEF7A-01",1,23490,23490,23490,,7
+Case,corsair-3000d-airflow,Corsair 3000D AIRFLOW (CC-9011251-WW),unverified,out-of-stock-only,,0,,,,,18
+Case,cooler-master-masterbox-nr200p,Cooler Master MasterBox NR200P Mini-ITX,unverified,out-of-stock-only,,0,,,,,13
+Case,fractal-design-terra,Fractal Design Terra,verified,,"Jade, FD-C-TER1N-03",2,25900,26645,27390,,6
+Case,fractal-design-north,Fractal Design North,verified,,"Chalk White TG Clear, FD-C-NOR1C-04",3,18198,20100,20190,,11
+Case,nzxt-h3-flow-2025,NZXT H3 Flow (2025),verified,,"White, CC-H31FW-01",1,4810,4810,4810,,4
+Case,fractal-design-pop-mini-air,Fractal Design Pop Mini Air,unverified,not-listed,,0,,,,,1
+Case,fractal-design-node-304,Fractal Design Node 304,unverified,out-of-stock-only,,0,,,,,4
+Graphics card,asus-dual-rtx3050-o6g,ASUS Dual GeForce RTX™ 3050 OC Edition 6GB GDDR6 (DUAL-RTX3050-O6G),verified,,,2,28900,29023,29146,,2
+Graphics card,asus-dual-rtx5060-o8g,ASUS Dual GeForce RTX™ 5060 8GB GDDR7 OC Edition (DUAL-RTX5060-O8G),verified,,,2,58999,59829.5,60660,,3
+Graphics card,sapphire-pulse-rx-9060-xt-oc-16gb,Sapphire PULSE AMD Radeon™ RX 9060 XT OC 16GB (11350-03-20G),verified,,,2,72600,74585,76570,,2
+Graphics card,sparkle-arc-b580-titan-oc,Sparkle Intel® Arc™ B580 TITAN OC 12GB (SB580T-12GOC),unverified,not-listed,,0,,,,,0
+Graphics card,asus-prime-rtx5070-o12g,ASUS Prime GeForce RTX™ 5070 OC Edition 12GB GDDR7 (PRIME-RTX5070-O12G),verified,,,1,123000,123000,123000,yes,6
+Graphics card,sapphire-pulse-rx-9070-xt,Sapphire PULSE AMD Radeon™ RX 9070 XT 16GB (11348-03-20G),verified,,,3,107999,111000,114130,,0
+Graphics card,sapphire-nitro-plus-rx-9070-xt,Sapphire NITRO+ AMD Radeon™ RX 9070 XT OC 16GB (11348-01-20G),verified,,,1,119000,119000,119000,,1
+Graphics card,asus-tuf-rtx5080-o16g,ASUS TUF Gaming GeForce RTX™ 5080 16GB GDDR7 OC Edition (TUF-RTX5080-O16G-GAMING),unverified,out-of-stock-only,,0,,,,,7
+Graphics card,asus-rog-astral-rtx5090-o32g,ASUS ROG Astral GeForce RTX™ 5090 32GB GDDR7 OC Edition (ROG-ASTRAL-RTX5090-O32G-GAMING),verified,,,1,950000,950000,950000,yes,14
+Graphics card,asus-rog-matrix-rtx5090-30th,ASUS ROG Matrix Platinum GeForce RTX™ 5090 30th Anniversary Edition,unverified,not-listed,,0,,,,,1
+Power supply,corsair-cv450,Corsair CV Series™ CV450 (CP-9020209),unverified,out-of-stock-only,,0,,,,,3
+Power supply,cooler-master-mwe-bronze-550-v3,Cooler Master MWE Bronze 550 V3 230V (MPE-5501-ACABW-3B),verified,,,3,4150,4200,4350,,2
+Power supply,corsair-cx650,Corsair CX Series CX650 (CP-9020278),verified,,,2,5210,5333,5456,,1
+Power supply,corsair-rm750e,Corsair RMe Series™ RM750e (CP-9020262),verified,,,1,9099,9099,9099,,10
+Power supply,corsair-sf750,Corsair SF Series SF750 Platinum (CP-9020284),verified,,,1,15300,15300,15300,,3
+Power supply,seasonic-focus-gx-850-atx31,Seasonic FOCUS GX-850 ATX 3.1,unverified,not-listed,,0,,,,,0
+Power supply,cooler-master-v850-sfx-gold,Cooler Master V850 SFX Gold (MPY-8501-SFHAGV),unverified,out-of-stock-only,,0,,,,,4
+Power supply,asus-rog-loki-sfx-l-1000w-platinum,ASUS ROG LOKI SFX-L 1000W Platinum,unverified,out-of-stock-only,,0,,,,,3
+Power supply,corsair-rm1000x,Corsair RMx Series RM1000x (CP-9020271),verified,,,4,15399,15500,15500,,9
+Power supply,nzxt-c1200-gold-atx31,NZXT C1200 Gold ATX 3.1,verified,,"Black, PA-2G2BB-UK",1,16990,16990,16990,,5

@@ -1,0 +1,7 @@
+budget_inr,qualifying,within_budget,may_exceed,matches_brute_force,cheapest_min_inr,cheapest_median_inr,cheapest_max_inr,with_single_listing_part,with_unusually_high_part,distinct_gpus,unpruned_nodes,visited_nodes,node_reduction_pct,rule_evaluations,rule_prunes,budget_prunes
+60000,0,0,0,yes,,,,0,0,0,48246,6,99.99,0,0,6
+75000,32,23,9,yes,66699,67152,67563,32,0,1,48246,297,99.38,126,18,199
+100000,290,261,29,yes,66699,67152,67563,283,0,2,48246,1172,97.57,916,113,581
+150000,1286,1199,87,yes,66699,67152,67563,1252,0,3,48246,2568,94.68,3562,336,529
+200000,1920,1882,38,yes,66699,67152,67563,1880,162,6,48246,3864,91.99,5960,1084,227
+300000,2016,2016,0,yes,66699,67152,67563,1976,216,6,48246,3918,91.88,6264,1164,96

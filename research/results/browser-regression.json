@@ -1,0 +1,526 @@
+{
+  "browser": "Chrome/158.0.8127.108",
+  "url": "http://localhost:3150",
+  "measuredAt": "2026-12-08T17:20:36.382Z",
+  "axeIncluded": true,
+  "checks": 45,
+  "passed": 45,
+  "failed": 0,
+  "results": [
+    {
+      "mode": "Explore",
+      "name": "four modes in the header",
+      "ok": true
+    },
+    {
+      "mode": "Explore",
+      "name": "3D canvas is drawn",
+      "ok": true
+    },
+    {
+      "mode": "Explore",
+      "name": "ten components listed",
+      "ok": true
+    },
+    {
+      "mode": "Explore",
+      "name": "selecting a component opens its details",
+      "ok": true
+    },
+    {
+      "mode": "Explore",
+      "name": "isolate shows the part alone",
+      "ok": true
+    },
+    {
+      "mode": "Explore",
+      "name": "back to the computer",
+      "ok": true
+    },
+    {
+      "mode": "Explore",
+      "name": "L toggles labels",
+      "ok": true
+    },
+    {
+      "mode": "Explore",
+      "name": "explode view",
+      "ok": true
+    },
+    {
+      "mode": "Explore",
+      "name": "guided disassembly starts at step 1 of 9",
+      "ok": true
+    },
+    {
+      "mode": "Explore",
+      "name": "all nine parts removed in order",
+      "ok": true
+    },
+    {
+      "mode": "Explore",
+      "name": "reassemble restores the computer",
+      "ok": true
+    },
+    {
+      "mode": "Explore",
+      "name": "a part can be hidden",
+      "ok": true
+    },
+    {
+      "mode": "Explore",
+      "name": "R resets hidden parts",
+      "ok": true
+    },
+    {
+      "mode": "Build",
+      "name": "starts empty",
+      "ok": true
+    },
+    {
+      "mode": "Build",
+      "name": "some parts ready, the rest locked",
+      "ok": true
+    },
+    {
+      "mode": "Build",
+      "name": "all ten installed in order",
+      "ok": true
+    },
+    {
+      "mode": "Build",
+      "name": "build again empties the bench",
+      "ok": true
+    },
+    {
+      "mode": "Build",
+      "name": "install from the tray",
+      "ok": true
+    },
+    {
+      "mode": "Build",
+      "name": "R resets the build",
+      "ok": true
+    },
+    {
+      "mode": "Compatibility",
+      "name": "ten products in each of six selectors",
+      "ok": true
+    },
+    {
+      "mode": "Compatibility",
+      "name": "150 random selections show exactly the library's six results (1 passed, 131 failed, 18 unverified)",
+      "ok": true
+    },
+    {
+      "mode": "Compatibility",
+      "name": "the planner’s cheapest build passes all six rules on screen",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "default budget",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹60000: no build, cheapest total stated",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹75000: count matches the library",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹75000: first page is the library's first 20, in order",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹75000: group headings",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹100000: count matches the library",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹100000: first page is the library's first 20, in order",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹100000: group headings",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹150000: count matches the library",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹150000: first page is the library's first 20, in order",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹150000: group headings",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹200000: count matches the library",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹200000: first page is the library's first 20, in order",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹200000: group headings",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹300000: count matches the library",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹300000: first page is the library's first 20, in order",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹300000: group headings",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "₹1,00,000: all 15 pages together are every build once, in order",
+      "ok": true
+    },
+    {
+      "mode": "Planner",
+      "name": "price flags shown on the dearest builds",
+      "ok": true
+    },
+    {
+      "mode": "All modes",
+      "name": "checker keeps its selections after switching modes",
+      "ok": true
+    },
+    {
+      "mode": "All modes",
+      "name": "planner keeps its budget after switching modes",
+      "ok": true
+    },
+    {
+      "mode": "All modes",
+      "name": "no horizontal overflow in any mode at 320–1440 px",
+      "ok": true
+    },
+    {
+      "mode": "All modes",
+      "name": "no console errors or warnings",
+      "ok": true
+    }
+  ],
+  "compatibilityRandomSelections": {
+    "compared": 150,
+    "mismatches": 0,
+    "outcomes": {
+      "ALL_CHECKS_PASSED": 1,
+      "FAILED": 131,
+      "UNVERIFIED": 18
+    }
+  },
+  "plannerScreenUpdateMs": [
+    {
+      "budget": 60000,
+      "ms": 17.7
+    },
+    {
+      "budget": 75000,
+      "ms": 30.5
+    },
+    {
+      "budget": 100000,
+      "ms": 28
+    },
+    {
+      "budget": 150000,
+      "ms": 46.3
+    },
+    {
+      "budget": 200000,
+      "ms": 21.8
+    },
+    {
+      "budget": 300000,
+      "ms": 25.7
+    }
+  ],
+  "layout": [
+    {
+      "width": 1440,
+      "mode": "Explore",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 1440,
+      "mode": "Build",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 1440,
+      "mode": "Compatibility",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 1440,
+      "mode": "Planner",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 1024,
+      "mode": "Explore",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 1024,
+      "mode": "Build",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 1024,
+      "mode": "Compatibility",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 1024,
+      "mode": "Planner",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 768,
+      "mode": "Explore",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 768,
+      "mode": "Build",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 768,
+      "mode": "Compatibility",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 768,
+      "mode": "Planner",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 390,
+      "mode": "Explore",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 390,
+      "mode": "Build",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 390,
+      "mode": "Compatibility",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 390,
+      "mode": "Planner",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 320,
+      "mode": "Explore",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 320,
+      "mode": "Build",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 320,
+      "mode": "Compatibility",
+      "horizontalOverflowPx": 0
+    },
+    {
+      "width": 320,
+      "mode": "Planner",
+      "horizontalOverflowPx": 0
+    }
+  ],
+  "accessibility": [
+    {
+      "width": 1440,
+      "mode": "Explore",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 1,
+          "first": ".brand-accent"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1,
+          "first": ".context-strip"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "mode": "Build",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 1,
+          "first": ".brand-accent"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1,
+          "first": ".context-strip > div"
+        },
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": 1,
+          "first": ".inspector-body"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "mode": "Compatibility",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 1,
+          "first": ".brand-accent"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1,
+          "first": ".context-strip"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "mode": "Planner",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 1,
+          "first": ".brand-accent"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1,
+          "first": ".context-strip"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "Explore",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 1,
+          "first": ".brand-accent"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1,
+          "first": ".context-strip"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "Build",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 1,
+          "first": ".brand-accent"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1,
+          "first": ".context-strip > div"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "Compatibility",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 1,
+          "first": ".brand-accent"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1,
+          "first": ".context-strip"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "Planner",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 1,
+          "first": ".brand-accent"
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1,
+          "first": ".context-strip"
+        }
+      ]
+    }
+  ],
+  "consoleErrors": []
+}

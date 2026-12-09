@@ -1,0 +1,1322 @@
+{
+  "description": "BuildBench research experiments for the NCDTE-2026 revision (TR2036). Real prices were read on the date stated; synthetic prices are labelled and used only for timing.",
+  "environment": {
+    "power": "battery",
+    "measuredAt": "2026-12-08T17:24:22.366Z",
+    "commit": "d3dd872",
+    "os": "Windows_NT 10.0.26300 (x64)",
+    "cpu": "Intel(R) Core(TM) Ultra 5 225H",
+    "logicalCores": 14,
+    "memoryGiB": 15.4,
+    "node": "v24.22.1",
+    "v8": "13.6.233.17-node.58",
+    "typescript": "5.9.3",
+    "next": "16.4.6",
+    "react": "19.2.9"
+  },
+  "originalCommit": "6999693",
+  "budgetsTested": [
+    60000,
+    75000,
+    100000,
+    150000,
+    200000,
+    300000
+  ],
+  "failures": [],
+  "discrepancies": [
+    "Builds containing an \"unusually high\" price appear at budgets of Rs 2,00,000 and Rs 3,00,000: their totals overstate typical market cost.",
+    "Priced products in no qualifying build: fractal-design-terra, corsair-sf750.",
+    "No Mini-ITX motherboard has a verified price, so no Mini-ITX or SFX build can be planned.",
+    "The planner's slot order is not the most efficient: it ranks 157 of 720 by rule evaluations on all 60 products (best motherboard>cpu>pcCase>psu>gpu>ram).",
+    "The technical notes said a real-price search takes \"under 5 ms\"; measured medians are at most 7.0029 ms, but the 95th percentile reaches 8.8661 ms and the slowest single run 10.3899 ms (upgraded planBuilds, budget unlimited). The notes have been corrected."
+  ],
+  "consistency": {
+    "catalogue": {
+      "perCategory": {
+        "motherboard": 10,
+        "cpu": 10,
+        "ram": 10,
+        "pcCase": 10,
+        "gpu": 10,
+        "psu": 10
+      },
+      "total": 60,
+      "uniqueIds": 60,
+      "uniqueNames": 60,
+      "sources": 78,
+      "brands": {
+        "motherboard": {
+          "ASUS": 8,
+          "MSI": 2
+        },
+        "cpu": {
+          "AMD": 6,
+          "Intel": 4
+        },
+        "ram": {
+          "Corsair": 4,
+          "Crucial": 2,
+          "G.Skill": 2,
+          "Kingston": 2
+        },
+        "pcCase": {
+          "Fractal Design": 5,
+          "Cooler Master": 2,
+          "NZXT": 2,
+          "Corsair": 1
+        },
+        "gpu": {
+          "ASUS": 6,
+          "Sapphire": 3,
+          "Sparkle": 1
+        },
+        "psu": {
+          "Corsair": 5,
+          "Cooler Master": 2,
+          "ASUS": 1,
+          "NZXT": 1,
+          "Seasonic": 1
+        }
+      },
+      "missingRuleFields": [],
+      "clearanceConditionsWithoutFigure": [
+        "nzxt-h5-flow-2024: with a front radiator fitted",
+        "cooler-master-masterbox-q300l: with a front radiator fitted",
+        "fractal-design-define-7: with a front radiator fitted",
+        "corsair-3000d-airflow: with a front radiator fitted"
+      ],
+      "conflictingManufacturerDocuments": [
+        "nzxt-h5-flow-2024",
+        "fractal-design-define-7",
+        "fractal-design-north",
+        "nzxt-h3-flow-2025",
+        "fractal-design-node-304"
+      ],
+      "psuFigureWording": {
+        "recommended": 6,
+        "minimum": 3,
+        "required": 1
+      },
+      "sockets": [
+        "AM4",
+        "AM5",
+        "LGA1700",
+        "LGA1851"
+      ],
+      "memoryTypes": [
+        "DDR4",
+        "DDR5"
+      ],
+      "boardFormFactors": [
+        "ATX",
+        "E-ATX",
+        "Micro-ATX",
+        "Mini-ITX"
+      ],
+      "psuFormFactors": [
+        "ATX",
+        "SFX",
+        "SFX-L"
+      ]
+    },
+    "rules": {
+      "ruleIds": [
+        "cpu-motherboard",
+        "ram-motherboard",
+        "motherboard-case",
+        "gpu-case",
+        "psu-gpu",
+        "psu-case"
+      ],
+      "pairOutcomes": [
+        {
+          "rule": "cpu-motherboard",
+          "pairs": 100,
+          "passed": 28,
+          "failed": 72,
+          "unverified": 0
+        },
+        {
+          "rule": "ram-motherboard",
+          "pairs": 100,
+          "passed": 50,
+          "failed": 50,
+          "unverified": 0
+        },
+        {
+          "rule": "motherboard-case",
+          "pairs": 100,
+          "passed": 62,
+          "failed": 38,
+          "unverified": 0
+        },
+        {
+          "rule": "gpu-case",
+          "pairs": 100,
+          "passed": 62,
+          "failed": 19,
+          "unverified": 19
+        },
+        {
+          "rule": "psu-gpu",
+          "pairs": 100,
+          "passed": 65,
+          "failed": 35,
+          "unverified": 0
+        },
+        {
+          "rule": "psu-case",
+          "pairs": 100,
+          "passed": 62,
+          "failed": 38,
+          "unverified": 0
+        }
+      ],
+      "radiatorOutcomes": [
+        {
+          "frontRadiator": "none",
+          "passed": 62,
+          "failed": 19,
+          "unverified": 19
+        },
+        {
+          "frontRadiator": "fitted",
+          "passed": 17,
+          "failed": 19,
+          "unverified": 64
+        },
+        {
+          "frontRadiator": "not stated",
+          "passed": 17,
+          "failed": 19,
+          "unverified": 64
+        }
+      ]
+    },
+    "pricing": {
+      "researched": "2026-12-08",
+      "records": 60,
+      "verified": 36,
+      "unverified": 24,
+      "observations": 74,
+      "rejectedListings": 243,
+      "singleListing": [
+        "asus-prime-b650m-a-wifi-ii",
+        "asus-prime-b860m-k-csm",
+        "corsair-cmk16gx4m1e3200c16",
+        "kingston-kf556c40bb-16",
+        "gskill-f4-3200c16s-16gvk",
+        "fractal-design-define-7",
+        "nzxt-h3-flow-2025",
+        "asus-prime-rtx5070-o12g",
+        "sapphire-nitro-plus-rx-9070-xt",
+        "asus-rog-astral-rtx5090-o32g",
+        "corsair-rm750e",
+        "corsair-sf750",
+        "nzxt-c1200-gold-atx31"
+      ],
+      "unusuallyHigh": [
+        "asus-prime-rtx5070-o12g",
+        "asus-rog-astral-rtx5090-o32g"
+      ],
+      "unverifiedReasons": {
+        "out-of-stock-only": 15,
+        "not-listed": 7,
+        "variant-ambiguous": 1,
+        "different-model": 1
+      },
+      "observationsPerRetailer": {
+        "PrimeABGB": 23,
+        "Vedant Computers": 14,
+        "PC Studio": 27,
+        "Computech Store": 10
+      },
+      "notConsulted": [
+        {
+          "retailer": "MD Computers",
+          "reason": "Refused (HTTP 403) the request for its product sitemap."
+        },
+        {
+          "retailer": "EliteHubs",
+          "reason": "Asks automated agents to identify themselves with a signed bot identity or a registered agent profile, which this research did not have."
+        }
+      ]
+    }
+  },
+  "comparison": [
+    {
+      "system": "original (commit 6999693)",
+      "products": 15,
+      "categories": 4,
+      "rules": 3,
+      "plannedParts": 4,
+      "combinations": 180,
+      "compatible": 24,
+      "unprunedNodes": 260,
+      "visitedNodes": 70,
+      "nodeReductionPct": 73.08,
+      "pricedProducts": 8,
+      "priceObservations": 17,
+      "pricedCombinations": 12,
+      "pricedCompatible": 2,
+      "cheapestBuildMin": 53460,
+      "pricesResearched": "2026-10-29",
+      "buildsAtBudget": {
+        "60000": 1,
+        "75000": 1,
+        "100000": 2,
+        "150000": 2,
+        "200000": 2,
+        "300000": 2
+      }
+    },
+    {
+      "system": "upgraded (commit d3dd872)",
+      "products": 60,
+      "categories": 6,
+      "rules": 6,
+      "plannedParts": 6,
+      "combinations": 1000000,
+      "compatible": 30445,
+      "unprunedNodes": 1111110,
+      "visitedNodes": 75440,
+      "nodeReductionPct": 93.21,
+      "pricedProducts": 36,
+      "priceObservations": 74,
+      "pricedCombinations": 40320,
+      "pricedCompatible": 2064,
+      "cheapestBuildMin": 66699,
+      "pricesResearched": "2026-12-08",
+      "buildsAtBudget": {
+        "60000": 0,
+        "75000": 32,
+        "100000": 290,
+        "150000": 1286,
+        "200000": 1920,
+        "300000": 2016
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "category": "Motherboard",
+      "products": 10,
+      "priced": 6,
+      "unpriced": 4,
+      "observations": 12,
+      "single_listing": 2,
+      "unusually_high": 0
+    },
+    {
+      "category": "CPU",
+      "products": 10,
+      "priced": 8,
+      "unpriced": 2,
+      "observations": 24,
+      "single_listing": 0,
+      "unusually_high": 0
+    },
+    {
+      "category": "RAM kit",
+      "products": 10,
+      "priced": 4,
+      "unpriced": 6,
+      "observations": 5,
+      "single_listing": 3,
+      "unusually_high": 0
+    },
+    {
+      "category": "Case",
+      "products": 10,
+      "priced": 5,
+      "unpriced": 5,
+      "observations": 9,
+      "single_listing": 2,
+      "unusually_high": 0
+    },
+    {
+      "category": "Graphics card",
+      "products": 10,
+      "priced": 7,
+      "unpriced": 3,
+      "observations": 12,
+      "single_listing": 3,
+      "unusually_high": 2
+    },
+    {
+      "category": "Power supply",
+      "products": 10,
+      "priced": 6,
+      "unpriced": 4,
+      "observations": 12,
+      "single_listing": 3,
+      "unusually_high": 0
+    }
+  ],
+  "bruteForce": {
+    "rulesOnly": {
+      "combinations": 1000000,
+      "overallOutcomes": {
+        "ALL_CHECKS_PASSED": 30445,
+        "FAILED": 965560,
+        "UNVERIFIED": 3995
+      },
+      "ruleOutcomes": {
+        "cpu-motherboard": {
+          "PASSED": 280000,
+          "FAILED": 720000,
+          "UNVERIFIED": 0
+        },
+        "ram-motherboard": {
+          "PASSED": 500000,
+          "FAILED": 500000,
+          "UNVERIFIED": 0
+        },
+        "motherboard-case": {
+          "PASSED": 620000,
+          "FAILED": 380000,
+          "UNVERIFIED": 0
+        },
+        "gpu-case": {
+          "PASSED": 620000,
+          "FAILED": 190000,
+          "UNVERIFIED": 190000
+        },
+        "psu-gpu": {
+          "PASSED": 650000,
+          "FAILED": 350000,
+          "UNVERIFIED": 0
+        },
+        "psu-case": {
+          "PASSED": 620000,
+          "FAILED": 380000,
+          "UNVERIFIED": 0
+        }
+      },
+      "backtrackingBuilds": 30445,
+      "bruteForceBuilds": 30445,
+      "sameSet": true,
+      "radiatorEffect": {
+        "none": 30445,
+        "fitted": 7330,
+        "notStated": 7330
+      }
+    },
+    "original": {
+      "combinations": 180,
+      "backtrackingBuilds": 24,
+      "bruteForceBuilds": 24
+    },
+    "realPrices": {
+      "combinations": 40320,
+      "compatible": 2064,
+      "plannerBuilds": 2064
+    },
+    "boundaries": {
+      "budgetsChecked": 8124,
+      "mismatches": 0,
+      "cheapest": {
+        "min": 66699,
+        "median": 67152,
+        "max": 67563,
+        "parts": [
+          "asus-prime-h610m-cs-d4",
+          "intel-core-i3-12100f",
+          "gskill-f4-3200c16s-16gvk",
+          "nzxt-h3-flow-2025",
+          "asus-dual-rtx3050-o6g",
+          "cooler-master-mwe-bronze-550-v3"
+        ],
+        "checks": [
+          {
+            "budget": 66698,
+            "within": 0,
+            "mayExceed": 0,
+            "agrees": true
+          },
+          {
+            "budget": 66699,
+            "within": 0,
+            "mayExceed": 1,
+            "agrees": true
+          },
+          {
+            "budget": 67562,
+            "within": 0,
+            "mayExceed": 2,
+            "agrees": true
+          },
+          {
+            "budget": 67563,
+            "within": 1,
+            "mayExceed": 1,
+            "agrees": true
+          }
+        ]
+      },
+      "dearest": {
+        "min": 1039528,
+        "median": 1040223,
+        "max": 1040378,
+        "parts": [
+          "asus-prime-b650m-a-wifi-ii",
+          "amd-ryzen-5-9600x",
+          "kingston-kf556c40bb-16",
+          "nzxt-h5-flow-2024",
+          "asus-rog-astral-rtx5090-o32g",
+          "nzxt-c1200-gold-atx31"
+        ],
+        "checks": [
+          {
+            "budget": 1040377,
+            "within": 2063,
+            "mayExceed": 1,
+            "agrees": true
+          },
+          {
+            "budget": 1040378,
+            "within": 2064,
+            "mayExceed": 0,
+            "agrees": true
+          }
+        ]
+      }
+    }
+  },
+  "efficiency": [
+    {
+      "scenario": "original, rules only (15 products, 4 parts)",
+      "prices": "none",
+      "order": "motherboard>cpu>ram>pcCase",
+      "sizes": "5x3x4x3",
+      "combinations": 180,
+      "unprunedNodes": 260,
+      "visitedNodes": 70,
+      "nodeReductionPct": 73.08,
+      "ruleEvaluations": 65,
+      "bruteForceRuleEvaluations": 540,
+      "evaluationReductionPct": 87.96,
+      "rulePrunes": 26,
+      "budgetPrunes": 0,
+      "builds": 24,
+      "ms": 0.371,
+      "evaluationsByRule": {
+        "cpu-motherboard": 15,
+        "ram-motherboard": 20,
+        "motherboard-case": 30
+      },
+      "prunedByRule": {
+        "cpu-motherboard": 10,
+        "ram-motherboard": 10,
+        "motherboard-case": 6
+      },
+      "unverifiedPrunes": 0
+    },
+    {
+      "scenario": "original, real prices, no budget",
+      "prices": "real (2026-10-29)",
+      "order": "motherboard>cpu>ram>pcCase",
+      "sizes": "2x3x2x1",
+      "combinations": 12,
+      "unprunedNodes": 32,
+      "visitedNodes": 14,
+      "nodeReductionPct": 56.25,
+      "ruleEvaluations": 12,
+      "bruteForceRuleEvaluations": 36,
+      "evaluationReductionPct": 66.67,
+      "rulePrunes": 6,
+      "budgetPrunes": 0,
+      "builds": 2,
+      "ms": 0.128,
+      "evaluationsByRule": {
+        "cpu-motherboard": 6,
+        "ram-motherboard": 4,
+        "motherboard-case": 2
+      },
+      "prunedByRule": {
+        "cpu-motherboard": 4,
+        "ram-motherboard": 2,
+        "motherboard-case": 0
+      },
+      "unverifiedPrunes": 0
+    },
+    {
+      "scenario": "upgraded, rules only (60 products, 6 parts)",
+      "prices": "none",
+      "order": "motherboard>cpu>ram>pcCase>gpu>psu",
+      "sizes": "10x10x10x10x10x10",
+      "combinations": 1000000,
+      "unprunedNodes": 1111110,
+      "visitedNodes": 75440,
+      "nodeReductionPct": 93.21,
+      "ruleEvaluations": 122935,
+      "bruteForceRuleEvaluations": 6000000,
+      "evaluationReductionPct": 97.95,
+      "rulePrunes": 37452,
+      "budgetPrunes": 0,
+      "builds": 30445,
+      "ms": 103.13,
+      "evaluationsByRule": {
+        "cpu-motherboard": 100,
+        "ram-motherboard": 280,
+        "motherboard-case": 1400,
+        "gpu-case": 8600,
+        "psu-gpu": 65050,
+        "psu-case": 47505
+      },
+      "prunedByRule": {
+        "cpu-motherboard": 72,
+        "ram-motherboard": 140,
+        "motherboard-case": 540,
+        "gpu-case": 2095,
+        "psu-gpu": 17545,
+        "psu-case": 17060
+      },
+      "unverifiedPrunes": 1320
+    },
+    {
+      "scenario": "upgraded, real prices, no budget",
+      "prices": "real (2026-12-08)",
+      "order": "motherboard>cpu>ram>pcCase>gpu>psu",
+      "sizes": "6x8x4x5x7x6",
+      "combinations": 40320,
+      "unprunedNodes": 48246,
+      "visitedNodes": 4062,
+      "nodeReductionPct": 91.58,
+      "ruleEvaluations": 6552,
+      "bruteForceRuleEvaluations": 241920,
+      "evaluationReductionPct": 97.29,
+      "rulePrunes": 1332,
+      "budgetPrunes": 0,
+      "builds": 2064,
+      "ms": 5.728,
+      "evaluationsByRule": {
+        "cpu-motherboard": 48,
+        "ram-motherboard": 48,
+        "motherboard-case": 120,
+        "gpu-case": 672,
+        "psu-gpu": 3168,
+        "psu-case": 2496
+      },
+      "prunedByRule": {
+        "cpu-motherboard": 36,
+        "ram-motherboard": 24,
+        "motherboard-case": 24,
+        "gpu-case": 144,
+        "psu-gpu": 672,
+        "psu-case": 432
+      },
+      "unverifiedPrunes": 120
+    },
+    {
+      "scenario": "upgraded, real prices, budget 60000",
+      "prices": "real (2026-12-08)",
+      "order": "motherboard>cpu>ram>pcCase>gpu>psu",
+      "sizes": "6x8x4x5x7x6",
+      "combinations": 40320,
+      "unprunedNodes": 48246,
+      "visitedNodes": 6,
+      "nodeReductionPct": 99.99,
+      "ruleEvaluations": 0,
+      "bruteForceRuleEvaluations": 241920,
+      "evaluationReductionPct": 100,
+      "rulePrunes": 0,
+      "budgetPrunes": 6,
+      "builds": 0,
+      "ms": 0.017,
+      "evaluationsByRule": {
+        "cpu-motherboard": 0,
+        "ram-motherboard": 0,
+        "motherboard-case": 0,
+        "gpu-case": 0,
+        "psu-gpu": 0,
+        "psu-case": 0
+      },
+      "prunedByRule": {
+        "cpu-motherboard": 0,
+        "ram-motherboard": 0,
+        "motherboard-case": 0,
+        "gpu-case": 0,
+        "psu-gpu": 0,
+        "psu-case": 0
+      },
+      "unverifiedPrunes": 0
+    },
+    {
+      "scenario": "upgraded, real prices, budget 75000",
+      "prices": "real (2026-12-08)",
+      "order": "motherboard>cpu>ram>pcCase>gpu>psu",
+      "sizes": "6x8x4x5x7x6",
+      "combinations": 40320,
+      "unprunedNodes": 48246,
+      "visitedNodes": 297,
+      "nodeReductionPct": 99.38,
+      "ruleEvaluations": 126,
+      "bruteForceRuleEvaluations": 241920,
+      "evaluationReductionPct": 99.95,
+      "rulePrunes": 18,
+      "budgetPrunes": 199,
+      "builds": 32,
+      "ms": 0.309,
+      "evaluationsByRule": {
+        "cpu-motherboard": 20,
+        "ram-motherboard": 12,
+        "motherboard-case": 15,
+        "gpu-case": 15,
+        "psu-gpu": 32,
+        "psu-case": 32
+      },
+      "prunedByRule": {
+        "cpu-motherboard": 14,
+        "ram-motherboard": 4,
+        "motherboard-case": 0,
+        "gpu-case": 0,
+        "psu-gpu": 0,
+        "psu-case": 0
+      },
+      "unverifiedPrunes": 0
+    },
+    {
+      "scenario": "upgraded, real prices, budget 100000",
+      "prices": "real (2026-12-08)",
+      "order": "motherboard>cpu>ram>pcCase>gpu>psu",
+      "sizes": "6x8x4x5x7x6",
+      "combinations": 40320,
+      "unprunedNodes": 48246,
+      "visitedNodes": 1172,
+      "nodeReductionPct": 97.57,
+      "ruleEvaluations": 916,
+      "bruteForceRuleEvaluations": 241920,
+      "evaluationReductionPct": 99.62,
+      "rulePrunes": 113,
+      "budgetPrunes": 581,
+      "builds": 290,
+      "ms": 0.813,
+      "evaluationsByRule": {
+        "cpu-motherboard": 48,
+        "ram-motherboard": 46,
+        "motherboard-case": 84,
+        "gpu-case": 76,
+        "psu-gpu": 331,
+        "psu-case": 331
+      },
+      "prunedByRule": {
+        "cpu-motherboard": 36,
+        "ram-motherboard": 24,
+        "motherboard-case": 12,
+        "gpu-case": 0,
+        "psu-gpu": 0,
+        "psu-case": 41
+      },
+      "unverifiedPrunes": 0
+    },
+    {
+      "scenario": "upgraded, real prices, budget 150000",
+      "prices": "real (2026-12-08)",
+      "order": "motherboard>cpu>ram>pcCase>gpu>psu",
+      "sizes": "6x8x4x5x7x6",
+      "combinations": 40320,
+      "unprunedNodes": 48246,
+      "visitedNodes": 2568,
+      "nodeReductionPct": 94.68,
+      "ruleEvaluations": 3562,
+      "bruteForceRuleEvaluations": 241920,
+      "evaluationReductionPct": 98.53,
+      "rulePrunes": 336,
+      "budgetPrunes": 529,
+      "builds": 1286,
+      "ms": 3.027,
+      "evaluationsByRule": {
+        "cpu-motherboard": 48,
+        "ram-motherboard": 48,
+        "motherboard-case": 120,
+        "gpu-case": 279,
+        "psu-gpu": 1538,
+        "psu-case": 1529
+      },
+      "prunedByRule": {
+        "cpu-motherboard": 36,
+        "ram-motherboard": 24,
+        "motherboard-case": 24,
+        "gpu-case": 0,
+        "psu-gpu": 9,
+        "psu-case": 243
+      },
+      "unverifiedPrunes": 0
+    },
+    {
+      "scenario": "upgraded, real prices, budget 200000",
+      "prices": "real (2026-12-08)",
+      "order": "motherboard>cpu>ram>pcCase>gpu>psu",
+      "sizes": "6x8x4x5x7x6",
+      "combinations": 40320,
+      "unprunedNodes": 48246,
+      "visitedNodes": 3864,
+      "nodeReductionPct": 91.99,
+      "ruleEvaluations": 5960,
+      "bruteForceRuleEvaluations": 241920,
+      "evaluationReductionPct": 97.54,
+      "rulePrunes": 1084,
+      "budgetPrunes": 227,
+      "builds": 1920,
+      "ms": 5.575,
+      "evaluationsByRule": {
+        "cpu-motherboard": 48,
+        "ram-motherboard": 48,
+        "motherboard-case": 120,
+        "gpu-case": 551,
+        "psu-gpu": 2864,
+        "psu-case": 2329
+      },
+      "prunedByRule": {
+        "cpu-motherboard": 36,
+        "ram-motherboard": 24,
+        "motherboard-case": 24,
+        "gpu-case": 56,
+        "psu-gpu": 535,
+        "psu-case": 409
+      },
+      "unverifiedPrunes": 56
+    },
+    {
+      "scenario": "upgraded, real prices, budget 300000",
+      "prices": "real (2026-12-08)",
+      "order": "motherboard>cpu>ram>pcCase>gpu>psu",
+      "sizes": "6x8x4x5x7x6",
+      "combinations": 40320,
+      "unprunedNodes": 48246,
+      "visitedNodes": 3918,
+      "nodeReductionPct": 91.88,
+      "ruleEvaluations": 6264,
+      "bruteForceRuleEvaluations": 241920,
+      "evaluationReductionPct": 97.41,
+      "rulePrunes": 1164,
+      "budgetPrunes": 96,
+      "builds": 2016,
+      "ms": 5.365,
+      "evaluationsByRule": {
+        "cpu-motherboard": 48,
+        "ram-motherboard": 48,
+        "motherboard-case": 120,
+        "gpu-case": 576,
+        "psu-gpu": 3024,
+        "psu-case": 2448
+      },
+      "prunedByRule": {
+        "cpu-motherboard": 36,
+        "ram-motherboard": 24,
+        "motherboard-case": 24,
+        "gpu-case": 72,
+        "psu-gpu": 576,
+        "psu-case": 432
+      },
+      "unverifiedPrunes": 72
+    }
+  ],
+  "searchOrders": {
+    "evaluated": 720,
+    "invariantBuildCounts": {
+      "rulesOnly": [
+        30445
+      ],
+      "priced": [
+        2064
+      ],
+      "budget": [
+        290
+      ]
+    },
+    "ranks": [
+      {
+        "field": "rules_only_visited",
+        "currentRank": 39,
+        "of": 720,
+        "current": 75440,
+        "best": 69390,
+        "bestOrder": "motherboard>cpu>ram>pcCase>psu>gpu",
+        "worst": 357110,
+        "worstOrder": "psu>ram>cpu>gpu>pcCase>motherboard",
+        "median": 114610
+      },
+      {
+        "field": "rules_only_evaluations",
+        "currentRank": 157,
+        "of": 720,
+        "current": 122935,
+        "best": 83825,
+        "bestOrder": "motherboard>cpu>pcCase>psu>gpu>ram",
+        "worst": 519920,
+        "worstOrder": "psu>ram>cpu>gpu>pcCase>motherboard",
+        "median": 155855
+      },
+      {
+        "field": "priced_visited",
+        "currentRank": 1,
+        "of": 720,
+        "current": 4062,
+        "best": 4062,
+        "bestOrder": "motherboard>cpu>ram>pcCase>gpu>psu",
+        "worst": 22944,
+        "worstOrder": "cpu>gpu>ram>psu>pcCase>motherboard",
+        "median": 7975.5
+      },
+      {
+        "field": "priced_evaluations",
+        "currentRank": 1,
+        "of": 720,
+        "current": 6552,
+        "best": 6552,
+        "bestOrder": "motherboard>cpu>ram>pcCase>gpu>psu",
+        "worst": 32176,
+        "worstOrder": "psu>ram>cpu>gpu>pcCase>motherboard",
+        "median": 11440
+      },
+      {
+        "field": "budget_100000_visited",
+        "currentRank": 91,
+        "of": 720,
+        "current": 1172,
+        "best": 721,
+        "bestOrder": "gpu>cpu>motherboard>ram>pcCase>psu",
+        "worst": 6517,
+        "worstOrder": "cpu>psu>ram>pcCase>gpu>motherboard",
+        "median": 2056.5
+      },
+      {
+        "field": "budget_100000_evaluations",
+        "currentRank": 1,
+        "of": 720,
+        "current": 916,
+        "best": 916,
+        "bestOrder": "motherboard>cpu>ram>pcCase>gpu>psu",
+        "worst": 4230,
+        "worstOrder": "psu>ram>cpu>pcCase>gpu>motherboard",
+        "median": 1664
+      }
+    ]
+  },
+  "budgets": {
+    "rows": [
+      {
+        "budget_inr": 60000,
+        "qualifying": 0,
+        "within_budget": 0,
+        "may_exceed": 0,
+        "matches_brute_force": "yes",
+        "cheapest_min_inr": "",
+        "cheapest_median_inr": "",
+        "cheapest_max_inr": "",
+        "with_single_listing_part": 0,
+        "with_unusually_high_part": 0,
+        "distinct_gpus": 0,
+        "unpruned_nodes": 48246,
+        "visited_nodes": 6,
+        "node_reduction_pct": 99.99,
+        "rule_evaluations": 0,
+        "rule_prunes": 0,
+        "budget_prunes": 6
+      },
+      {
+        "budget_inr": 75000,
+        "qualifying": 32,
+        "within_budget": 23,
+        "may_exceed": 9,
+        "matches_brute_force": "yes",
+        "cheapest_min_inr": 66699,
+        "cheapest_median_inr": 67152,
+        "cheapest_max_inr": 67563,
+        "with_single_listing_part": 32,
+        "with_unusually_high_part": 0,
+        "distinct_gpus": 1,
+        "unpruned_nodes": 48246,
+        "visited_nodes": 297,
+        "node_reduction_pct": 99.38,
+        "rule_evaluations": 126,
+        "rule_prunes": 18,
+        "budget_prunes": 199
+      },
+      {
+        "budget_inr": 100000,
+        "qualifying": 290,
+        "within_budget": 261,
+        "may_exceed": 29,
+        "matches_brute_force": "yes",
+        "cheapest_min_inr": 66699,
+        "cheapest_median_inr": 67152,
+        "cheapest_max_inr": 67563,
+        "with_single_listing_part": 283,
+        "with_unusually_high_part": 0,
+        "distinct_gpus": 2,
+        "unpruned_nodes": 48246,
+        "visited_nodes": 1172,
+        "node_reduction_pct": 97.57,
+        "rule_evaluations": 916,
+        "rule_prunes": 113,
+        "budget_prunes": 581
+      },
+      {
+        "budget_inr": 150000,
+        "qualifying": 1286,
+        "within_budget": 1199,
+        "may_exceed": 87,
+        "matches_brute_force": "yes",
+        "cheapest_min_inr": 66699,
+        "cheapest_median_inr": 67152,
+        "cheapest_max_inr": 67563,
+        "with_single_listing_part": 1252,
+        "with_unusually_high_part": 0,
+        "distinct_gpus": 3,
+        "unpruned_nodes": 48246,
+        "visited_nodes": 2568,
+        "node_reduction_pct": 94.68,
+        "rule_evaluations": 3562,
+        "rule_prunes": 336,
+        "budget_prunes": 529
+      },
+      {
+        "budget_inr": 200000,
+        "qualifying": 1920,
+        "within_budget": 1882,
+        "may_exceed": 38,
+        "matches_brute_force": "yes",
+        "cheapest_min_inr": 66699,
+        "cheapest_median_inr": 67152,
+        "cheapest_max_inr": 67563,
+        "with_single_listing_part": 1880,
+        "with_unusually_high_part": 162,
+        "distinct_gpus": 6,
+        "unpruned_nodes": 48246,
+        "visited_nodes": 3864,
+        "node_reduction_pct": 91.99,
+        "rule_evaluations": 5960,
+        "rule_prunes": 1084,
+        "budget_prunes": 227
+      },
+      {
+        "budget_inr": 300000,
+        "qualifying": 2016,
+        "within_budget": 2016,
+        "may_exceed": 0,
+        "matches_brute_force": "yes",
+        "cheapest_min_inr": 66699,
+        "cheapest_median_inr": 67152,
+        "cheapest_max_inr": 67563,
+        "with_single_listing_part": 1976,
+        "with_unusually_high_part": 216,
+        "distinct_gpus": 6,
+        "unpruned_nodes": 48246,
+        "visited_nodes": 3918,
+        "node_reduction_pct": 91.88,
+        "rule_evaluations": 6264,
+        "rule_prunes": 1164,
+        "budget_prunes": 96
+      }
+    ],
+    "details": [
+      {
+        "budget": 60000,
+        "byGpu": {},
+        "bySocket": {},
+        "firstBuild": []
+      },
+      {
+        "budget": 75000,
+        "byGpu": {
+          "ASUS Dual GeForce RTX™ 3050 OC Edition 6GB GDDR6 (DUAL-RTX3050-O6G)": 32
+        },
+        "bySocket": {
+          "LGA1700": 20,
+          "AM4": 12
+        },
+        "firstBuild": [
+          "Motherboard: ASUS PRIME H610M-CS D4",
+          "CPU: Intel Core™ i3-12100F",
+          "RAM kit: G.Skill Ripjaws V 16GB (1x16GB) DDR4-3200 CL16 (F4-3200C16S-16GVK)",
+          "Case: NZXT H3 Flow (2025)",
+          "Graphics card: ASUS Dual GeForce RTX™ 3050 OC Edition 6GB GDDR6 (DUAL-RTX3050-O6G)",
+          "Power supply: Cooler Master MWE Bronze 550 V3 230V (MPE-5501-ACABW-3B)"
+        ]
+      },
+      {
+        "budget": 100000,
+        "byGpu": {
+          "ASUS Dual GeForce RTX™ 3050 OC Edition 6GB GDDR6 (DUAL-RTX3050-O6G)": 284,
+          "ASUS Dual GeForce RTX™ 5060 8GB GDDR7 OC Edition (DUAL-RTX5060-O8G)": 6
+        },
+        "bySocket": {
+          "LGA1700": 173,
+          "AM4": 102,
+          "LGA1851": 11,
+          "AM5": 4
+        },
+        "firstBuild": [
+          "Motherboard: ASUS PRIME H610M-CS D4",
+          "CPU: Intel Core™ i3-12100F",
+          "RAM kit: G.Skill Ripjaws V 16GB (1x16GB) DDR4-3200 CL16 (F4-3200C16S-16GVK)",
+          "Case: NZXT H3 Flow (2025)",
+          "Graphics card: ASUS Dual GeForce RTX™ 3050 OC Edition 6GB GDDR6 (DUAL-RTX3050-O6G)",
+          "Power supply: Cooler Master MWE Bronze 550 V3 230V (MPE-5501-ACABW-3B)"
+        ]
+      },
+      {
+        "budget": 150000,
+        "byGpu": {
+          "ASUS Dual GeForce RTX™ 3050 OC Edition 6GB GDDR6 (DUAL-RTX3050-O6G)": 480,
+          "ASUS Dual GeForce RTX™ 5060 8GB GDDR7 OC Edition (DUAL-RTX5060-O8G)": 449,
+          "Sapphire PULSE AMD Radeon™ RX 9060 XT OC 16GB (11350-03-20G)": 357
+        },
+        "bySocket": {
+          "LGA1700": 681,
+          "AM4": 356,
+          "LGA1851": 94,
+          "AM5": 155
+        },
+        "firstBuild": [
+          "Motherboard: ASUS PRIME H610M-CS D4",
+          "CPU: Intel Core™ i3-12100F",
+          "RAM kit: G.Skill Ripjaws V 16GB (1x16GB) DDR4-3200 CL16 (F4-3200C16S-16GVK)",
+          "Case: NZXT H3 Flow (2025)",
+          "Graphics card: ASUS Dual GeForce RTX™ 3050 OC Edition 6GB GDDR6 (DUAL-RTX3050-O6G)",
+          "Power supply: Cooler Master MWE Bronze 550 V3 230V (MPE-5501-ACABW-3B)"
+        ]
+      },
+      {
+        "budget": 200000,
+        "byGpu": {
+          "ASUS Dual GeForce RTX™ 3050 OC Edition 6GB GDDR6 (DUAL-RTX3050-O6G)": 480,
+          "ASUS Dual GeForce RTX™ 5060 8GB GDDR7 OC Edition (DUAL-RTX5060-O8G)": 480,
+          "Sapphire PULSE AMD Radeon™ RX 9060 XT OC 16GB (11350-03-20G)": 480,
+          "Sapphire PULSE AMD Radeon™ RX 9070 XT 16GB (11348-03-20G)": 207,
+          "ASUS Prime GeForce RTX™ 5070 OC Edition 12GB GDDR7 (PRIME-RTX5070-O12G)": 162,
+          "Sapphire NITRO+ AMD Radeon™ RX 9070 XT OC 16GB (11348-01-20G)": 111
+        },
+        "bySocket": {
+          "LGA1700": 989,
+          "AM4": 504,
+          "LGA1851": 154,
+          "AM5": 273
+        },
+        "firstBuild": [
+          "Motherboard: ASUS PRIME H610M-CS D4",
+          "CPU: Intel Core™ i3-12100F",
+          "RAM kit: G.Skill Ripjaws V 16GB (1x16GB) DDR4-3200 CL16 (F4-3200C16S-16GVK)",
+          "Case: NZXT H3 Flow (2025)",
+          "Graphics card: ASUS Dual GeForce RTX™ 3050 OC Edition 6GB GDDR6 (DUAL-RTX3050-O6G)",
+          "Power supply: Cooler Master MWE Bronze 550 V3 230V (MPE-5501-ACABW-3B)"
+        ]
+      },
+      {
+        "budget": 300000,
+        "byGpu": {
+          "ASUS Dual GeForce RTX™ 3050 OC Edition 6GB GDDR6 (DUAL-RTX3050-O6G)": 480,
+          "ASUS Dual GeForce RTX™ 5060 8GB GDDR7 OC Edition (DUAL-RTX5060-O8G)": 480,
+          "Sapphire PULSE AMD Radeon™ RX 9060 XT OC 16GB (11350-03-20G)": 480,
+          "Sapphire PULSE AMD Radeon™ RX 9070 XT 16GB (11348-03-20G)": 216,
+          "ASUS Prime GeForce RTX™ 5070 OC Edition 12GB GDDR7 (PRIME-RTX5070-O12G)": 216,
+          "Sapphire NITRO+ AMD Radeon™ RX 9070 XT OC 16GB (11348-01-20G)": 144
+        },
+        "bySocket": {
+          "LGA1700": 1008,
+          "AM4": 504,
+          "LGA1851": 168,
+          "AM5": 336
+        },
+        "firstBuild": [
+          "Motherboard: ASUS PRIME H610M-CS D4",
+          "CPU: Intel Core™ i3-12100F",
+          "RAM kit: G.Skill Ripjaws V 16GB (1x16GB) DDR4-3200 CL16 (F4-3200C16S-16GVK)",
+          "Case: NZXT H3 Flow (2025)",
+          "Graphics card: ASUS Dual GeForce RTX™ 3050 OC Edition 6GB GDDR6 (DUAL-RTX3050-O6G)",
+          "Power supply: Cooler Master MWE Bronze 550 V3 230V (MPE-5501-ACABW-3B)"
+        ]
+      }
+    ]
+  },
+  "performance": {
+    "repeated": [
+      {
+        "scenario": "upgraded planBuilds, budget 60000",
+        "prices": "real",
+        "warmup": 10,
+        "n": 50,
+        "median": 0.014,
+        "mean": 0.0148,
+        "sd": 0.0029,
+        "cvPct": 19.44,
+        "min": 0.0131,
+        "p5": 0.0134,
+        "q1": 0.0138,
+        "q3": 0.015,
+        "iqr": 0.0012,
+        "p95": 0.0162,
+        "max": 0.0337
+      },
+      {
+        "scenario": "upgraded planBuilds, budget 75000",
+        "prices": "real",
+        "warmup": 10,
+        "n": 50,
+        "median": 0.0996,
+        "mean": 0.1021,
+        "sd": 0.0155,
+        "cvPct": 15.15,
+        "min": 0.0966,
+        "p5": 0.0969,
+        "q1": 0.0985,
+        "q3": 0.1008,
+        "iqr": 0.0023,
+        "p95": 0.1078,
+        "max": 0.2075
+      },
+      {
+        "scenario": "upgraded planBuilds, budget 100000",
+        "prices": "real",
+        "warmup": 10,
+        "n": 50,
+        "median": 0.6956,
+        "mean": 0.808,
+        "sd": 0.2805,
+        "cvPct": 34.72,
+        "min": 0.6303,
+        "p5": 0.6402,
+        "q1": 0.6828,
+        "q3": 0.8483,
+        "iqr": 0.1654,
+        "p95": 1.2301,
+        "max": 2.2467
+      },
+      {
+        "scenario": "upgraded planBuilds, budget 150000",
+        "prices": "real",
+        "warmup": 10,
+        "n": 50,
+        "median": 3.7513,
+        "mean": 3.7798,
+        "sd": 0.8072,
+        "cvPct": 21.36,
+        "min": 2.7819,
+        "p5": 2.9152,
+        "q1": 3.0064,
+        "q3": 4.2779,
+        "iqr": 1.2715,
+        "p95": 5.206,
+        "max": 5.8358
+      },
+      {
+        "scenario": "upgraded planBuilds, budget 200000",
+        "prices": "real",
+        "warmup": 10,
+        "n": 50,
+        "median": 6.3058,
+        "mean": 6.4328,
+        "sd": 1.1355,
+        "cvPct": 17.65,
+        "min": 5.0343,
+        "p5": 5.0607,
+        "q1": 5.5132,
+        "q3": 6.8063,
+        "iqr": 1.2931,
+        "p95": 8.4955,
+        "max": 10.2883
+      },
+      {
+        "scenario": "upgraded planBuilds, budget 300000",
+        "prices": "real",
+        "warmup": 10,
+        "n": 50,
+        "median": 6.6561,
+        "mean": 6.6909,
+        "sd": 1.122,
+        "cvPct": 16.77,
+        "min": 5.1475,
+        "p5": 5.2037,
+        "q1": 5.5257,
+        "q3": 7.6537,
+        "iqr": 2.128,
+        "p95": 8.4858,
+        "max": 8.6594
+      },
+      {
+        "scenario": "upgraded planBuilds, budget unlimited",
+        "prices": "real",
+        "warmup": 10,
+        "n": 50,
+        "median": 7.0029,
+        "mean": 7.0383,
+        "sd": 1.0574,
+        "cvPct": 15.02,
+        "min": 5.608,
+        "p5": 5.6726,
+        "q1": 6.1848,
+        "q3": 7.5589,
+        "iqr": 1.3741,
+        "p95": 8.8661,
+        "max": 10.3899
+      },
+      {
+        "scenario": "original planBuilds, budget 60000",
+        "prices": "real (2026-10-29)",
+        "warmup": 10,
+        "n": 50,
+        "median": 0.0233,
+        "mean": 0.0504,
+        "sd": 0.0773,
+        "cvPct": 153.27,
+        "min": 0.019,
+        "p5": 0.0191,
+        "q1": 0.0206,
+        "q3": 0.0319,
+        "iqr": 0.0113,
+        "p95": 0.1637,
+        "max": 0.4462
+      },
+      {
+        "scenario": "upgraded searchBuilds, all 60 products, rules only",
+        "prices": "none",
+        "warmup": 3,
+        "n": 20,
+        "median": 111.2032,
+        "mean": 113.9451,
+        "sd": 9.9964,
+        "cvPct": 8.77,
+        "min": 102.6841,
+        "p5": 103.7947,
+        "q1": 108.3153,
+        "q3": 117.7667,
+        "iqr": 9.4514,
+        "p95": 135.8944,
+        "max": 141.6669
+      },
+      {
+        "scenario": "upgraded planBuilds, all 60 priced, unlimited budget",
+        "prices": "SYNTHETIC",
+        "warmup": 3,
+        "n": 20,
+        "median": 218.7953,
+        "mean": 222.4291,
+        "sd": 13.0406,
+        "cvPct": 5.86,
+        "min": 203.8681,
+        "p5": 205.9667,
+        "q1": 213.662,
+        "q3": 229.0259,
+        "iqr": 15.3639,
+        "p95": 242.0721,
+        "max": 255.6715
+      }
+    ],
+    "singleRuns": [
+      {
+        "scenario": "brute force, 1,000,000 combinations, six-rule report each",
+        "prices": "none",
+        "ms": 3970
+      },
+      {
+        "scenario": "brute force, 40320 priced combinations, six-rule report each",
+        "prices": "real",
+        "ms": 171
+      }
+    ]
+  }
+}

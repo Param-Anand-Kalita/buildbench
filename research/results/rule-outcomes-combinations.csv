@@ -1,0 +1,7 @@
+rule,combinations,passed,failed,unverified
+cpu-motherboard,1000000,280000,720000,0
+ram-motherboard,1000000,500000,500000,0
+motherboard-case,1000000,620000,380000,0
+gpu-case,1000000,620000,190000,190000
+psu-gpu,1000000,650000,350000,0
+psu-case,1000000,620000,380000,0

@@ -1,0 +1,7 @@
+rule,pairs,passed,failed,unverified
+cpu-motherboard,100,28,72,0
+ram-motherboard,100,50,50,0
+motherboard-case,100,62,38,0
+gpu-case,100,62,19,19
+psu-gpu,100,65,35,0
+psu-case,100,62,38,0

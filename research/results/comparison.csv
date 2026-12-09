@@ -1,0 +1,3 @@
+system,products,categories,rules,plannedParts,combinations,compatible,unprunedNodes,visitedNodes,nodeReductionPct,pricedProducts,priceObservations,pricedCombinations,pricedCompatible,cheapestBuildMin,pricesResearched,builds_at_60000,builds_at_75000,builds_at_100000,builds_at_150000,builds_at_200000,builds_at_300000
+original (commit 6999693),15,4,3,4,180,24,260,70,73.08,8,17,12,2,53460,2026-10-29,1,1,2,2,2,2
+upgraded (commit d3dd872),60,6,6,6,1000000,30445,1111110,75440,93.21,36,74,40320,2064,66699,2026-12-08,0,32,290,1286,1920,2016

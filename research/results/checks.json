@@ -1,0 +1,97 @@
+{
+  "tests": {
+    "exitCode": 0,
+    "seconds": 1,
+    "tests": 114,
+    "pass": 114,
+    "fail": 0
+  },
+  "typecheck": {
+    "exitCode": 0,
+    "seconds": 2.3,
+    "output": [
+      "> buildbench@0.1.0 typecheck",
+      "> tsc --noEmit"
+    ]
+  },
+  "lint": {
+    "exitCode": 1,
+    "errors": 29,
+    "warnings": 1,
+    "byRule": {
+      "error jsx-a11y(prefer-tag-over-role)": 15,
+      "error jsx-a11y(label-has-associated-control)": 3,
+      "error jsx-a11y(anchor-has-content)": 1,
+      "error jsx-a11y(click-events-have-key-events)": 1,
+      "error jsx-a11y(no-noninteractive-element-interactions)": 1,
+      "error react(react-compiler)": 4,
+      "error react-hooks(exhaustive-deps)": 1,
+      "warning import(no-anonymous-default-export)": 1,
+      "error typescript(restrict-template-expressions)": 3
+    },
+    "byFile": {
+      "components/viewport-toolbar.tsx": 3,
+      "components/ui/pagination.tsx": 1,
+      "components/ui/input-group.tsx": 4,
+      "components/ui/input-otp.tsx": 1,
+      "components/ui/spinner.tsx": 1,
+      "components/ui/breadcrumb.tsx": 1,
+      "components/pc-viewport.tsx": 3,
+      "components/ui/button-group.tsx": 1,
+      "components/ui/carousel.tsx": 3,
+      "hooks/use-mobile.ts": 1,
+      "components/hardware-lab.tsx": 3,
+      "components/build-mode.tsx": 1,
+      "components/ui/label.tsx": 1,
+      "postcss.config.mjs": 1,
+      "components/ui/item.tsx": 1,
+      "components/ui/field.tsx": 1,
+      "components/ui/chart.tsx": 3
+    },
+    "findings": [
+      "components/viewport-toolbar.tsx:22:37: Prefer `address, details, fieldset, hgroup, optgroup` over `role` attribute `group`. [Error/jsx-a11y(prefer-tag-over-role)]",
+      "components/viewport-toolbar.tsx:29:37: Prefer `address, details, fieldset, hgroup, optgroup` over `role` attribute `group`. [Error/jsx-a11y(prefer-tag-over-role)]",
+      "components/viewport-toolbar.tsx:36:7: A form label must be associated with a control. [Error/jsx-a11y(label-has-associated-control)]",
+      "components/ui/pagination.tsx:58:9: Missing accessible content when using `a` elements. [Error/jsx-a11y(anchor-has-content)]",
+      "components/ui/input-group.tsx:15:7: Prefer `address, details, fieldset, hgroup, optgroup` over `role` attribute `group`. [Error/jsx-a11y(prefer-tag-over-role)]",
+      "components/ui/input-group.tsx:52:5: Enforce a clickable non-interactive element has at least one keyboard event listener. [Error/jsx-a11y(click-events-have-key-events)]",
+      "components/ui/input-group.tsx:52:6: Non-interactive elements should not be assigned mouse or keyboard event listeners. [Error/jsx-a11y(no-noninteractive-element-interactions)]",
+      "components/ui/input-group.tsx:53:7: Prefer `address, details, fieldset, hgroup, optgroup` over `role` attribute `group`. [Error/jsx-a11y(prefer-tag-over-role)]",
+      "components/ui/input-otp.tsx:78:7: Prefer `hr` over `role` attribute `separator`. [Error/jsx-a11y(prefer-tag-over-role)]",
+      "components/ui/spinner.tsx:8:7: Prefer `output` over `role` attribute `status`. [Error/jsx-a11y(prefer-tag-over-role)]",
+      "components/ui/breadcrumb.tsx:66:7: Prefer `a, area` over `role` attribute `link`. [Error/jsx-a11y(prefer-tag-over-role)]",
+      "components/pc-viewport.tsx:18:3: Refs: Cannot access refs during render [Error/react(react-compiler)]",
+      "components/pc-viewport.tsx:46:46: React Hook useEffect has a missing dependency: 'props' [Error/react-hooks(exhaustive-deps)]",
+      "components/pc-viewport.tsx:48:57: Prefer `output` over `role` attribute `status`. [Error/jsx-a11y(prefer-tag-over-role)]",
+      "components/ui/button-group.tsx:32:7: Prefer `address, details, fieldset, hgroup, optgroup` over `role` attribute `group`. [Error/jsx-a11y(prefer-tag-over-role)]",
+      "components/ui/carousel.tsx:98:5: EffectSetState: Calling setState synchronously within an effect can trigger cascading renders [Error/react(react-compiler)]",
+      "components/ui/carousel.tsx:124:9: Prefer `section` over `role` attribute `region`. [Error/jsx-a11y(prefer-tag-over-role)]",
+      "components/ui/carousel.tsx:161:7: Prefer `address, details, fieldset, hgroup, optgroup` over `role` attribute `group`. [Error/jsx-a11y(prefer-tag-over-role)]",
+      "hooks/use-mobile.ts:16:5: EffectSetState: Calling setState synchronously within an effect can trigger cascading renders [Error/react(react-compiler)]",
+      "components/hardware-lab.tsx:60:3: Refs: Cannot access refs during render [Error/react(react-compiler)]",
+      "components/hardware-lab.tsx:129:50: Prefer `output` over `role` attribute `status`. [Error/jsx-a11y(prefer-tag-over-role)]",
+      "components/hardware-lab.tsx:133:1112: A form label must be associated with a control. [Error/jsx-a11y(label-has-associated-control)]",
+      "components/build-mode.tsx:415:50: Prefer `output` over `role` attribute `status`. [Error/jsx-a11y(prefer-tag-over-role)]",
+      "components/ui/label.tsx:9:5: A form label must be associated with a control. [Error/jsx-a11y(label-has-associated-control)]",
+      "postcss.config.mjs:1:1: Assign object to a variable before exporting as module default [Warning/import(no-anonymous-default-export)]",
+      "components/ui/item.tsx:12:7: Prefer `menu, ol, ul` over `role` attribute `list`. [Error/jsx-a11y(prefer-tag-over-role)]",
+      "components/ui/field.tsx:79:7: Prefer `address, details, fieldset, hgroup, optgroup` over `role` attribute `group`. [Error/jsx-a11y(prefer-tag-over-role)]",
+      "components/ui/chart.tsx:155:20: Invalid type used in template literal expression. [Error/typescript(restrict-template-expressions)]",
+      "components/ui/chart.tsx:203:28: Invalid type used in template literal expression. [Error/typescript(restrict-template-expressions)]",
+      "components/ui/chart.tsx:302:26: Invalid type used in template literal expression. [Error/typescript(restrict-template-expressions)]"
+    ],
+    "researchFiles": []
+  },
+  "build": {
+    "exitCode": 0,
+    "seconds": 9,
+    "summary": [
+      "▲ Next.js 16.4.6 (Turbopack)",
+      "✓ Compiled successfully in 2.6s",
+      "Route (app)",
+      "┌ ○ /",
+      "└ ○ /_not-found",
+      "○  (Static)  prerendered as static content"
+    ]
+  }
+}

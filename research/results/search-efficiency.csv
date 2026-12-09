@@ -1,0 +1,11 @@
+scenario,prices,order,sizes,combinations,unprunedNodes,visitedNodes,nodeReductionPct,ruleEvaluations,bruteForceRuleEvaluations,evaluationReductionPct,rulePrunes,budgetPrunes,builds,ms,unverifiedPrunes,pruned_cpu-motherboard,pruned_ram-motherboard,pruned_motherboard-case
+"original, rules only (15 products, 4 parts)",none,motherboard>cpu>ram>pcCase,5x3x4x3,180,260,70,73.08,65,540,87.96,26,0,24,0.371,0,10,10,6
+"original, real prices, no budget",real (2026-10-29),motherboard>cpu>ram>pcCase,2x3x2x1,12,32,14,56.25,12,36,66.67,6,0,2,0.128,0,4,2,0
+"upgraded, rules only (60 products, 6 parts)",none,motherboard>cpu>ram>pcCase>gpu>psu,10x10x10x10x10x10,1000000,1111110,75440,93.21,122935,6000000,97.95,37452,0,30445,103.13,1320,72,140,540
+"upgraded, real prices, no budget",real (2026-12-08),motherboard>cpu>ram>pcCase>gpu>psu,6x8x4x5x7x6,40320,48246,4062,91.58,6552,241920,97.29,1332,0,2064,5.728,120,36,24,24
+"upgraded, real prices, budget 60000",real (2026-12-08),motherboard>cpu>ram>pcCase>gpu>psu,6x8x4x5x7x6,40320,48246,6,99.99,0,241920,100,0,6,0,0.017,0,0,0,0
+"upgraded, real prices, budget 75000",real (2026-12-08),motherboard>cpu>ram>pcCase>gpu>psu,6x8x4x5x7x6,40320,48246,297,99.38,126,241920,99.95,18,199,32,0.309,0,14,4,0
+"upgraded, real prices, budget 100000",real (2026-12-08),motherboard>cpu>ram>pcCase>gpu>psu,6x8x4x5x7x6,40320,48246,1172,97.57,916,241920,99.62,113,581,290,0.813,0,36,24,12
+"upgraded, real prices, budget 150000",real (2026-12-08),motherboard>cpu>ram>pcCase>gpu>psu,6x8x4x5x7x6,40320,48246,2568,94.68,3562,241920,98.53,336,529,1286,3.027,0,36,24,24
+"upgraded, real prices, budget 200000",real (2026-12-08),motherboard>cpu>ram>pcCase>gpu>psu,6x8x4x5x7x6,40320,48246,3864,91.99,5960,241920,97.54,1084,227,1920,5.575,56,36,24,24
+"upgraded, real prices, budget 300000",real (2026-12-08),motherboard>cpu>ram>pcCase>gpu>psu,6x8x4x5x7x6,40320,48246,3918,91.88,6264,241920,97.41,1164,96,2016,5.365,72,36,24,24
