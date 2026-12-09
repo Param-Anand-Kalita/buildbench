@@ -21,7 +21,9 @@ import {
   PanelLeft,
   PartyPopper,
   Power,
+  Redo2,
   RotateCcw,
+  Undo2,
 } from 'lucide-react';
 import { COMPONENTS, PART_IDS, type PartId } from '@/lib/components-data';
 import { BUILD_ORDER, MOUNT_SITES, canInstall, missingRequirements, nextBuildStep, partLocation, releaseUnavailableLoose, resolveDrop, trayParts, uninstallWithDependents, withoutLoose, type DropPoint, type LoosePlacements } from '@/lib/assembly';
@@ -57,6 +59,7 @@ const needsLabel = (needs: string[]) => {
 
 type DragSession = { id: PartId; pointerId: number; startX: number; startY: number; active: boolean; card: HTMLElement };
 type DragZone = 'outside' | 'viewport' | 'target';
+type Snapshot = { installed: PartId[]; loose: LoosePlacements; completed: boolean };
 
 export default function BuildMode({ onModeChange }: { onModeChange: (mode: Mode) => void }) {
   const [installed, setInstalled] = useState<PartId[]>(() => recall('build-installed', []));
@@ -162,6 +165,41 @@ export default function BuildMode({ onModeChange }: { onModeChange: (mode: Mode)
     viewport.current?.view('perspective');
     setToast('Starting fresh. Drag components to build!');
   }, [cancelDrag]);
+
+  // ── Undo / redo: every committed change to the build (installed, loose, completed) is a snapshot. ──
+  const current = useRef<Snapshot>({ installed, loose, completed });
+  const past = useRef<Snapshot[]>([]);
+  const future = useRef<Snapshot[]>([]);
+  const travelling = useRef(false);
+  const [historySize, setHistorySize] = useState({ undo: 0, redo: 0 });
+  useEffect(() => {
+    const cur = current.current;
+    if (cur.installed === installed && cur.loose === loose && cur.completed === completed) return;
+    if (!travelling.current) {
+      past.current.push(cur);
+      future.current = [];
+    }
+    travelling.current = false;
+    current.current = { installed, loose, completed };
+    setHistorySize({ undo: past.current.length, redo: future.current.length });
+  }, [installed, loose, completed]);
+
+  const travel = useCallback((direction: 'undo' | 'redo') => {
+    const from = direction === 'undo' ? past.current : future.current;
+    const to = direction === 'undo' ? future.current : past.current;
+    const target = from.pop();
+    if (!target) return;
+    cancelDrag();
+    to.push(current.current);
+    travelling.current = true;
+    setInstalled(target.installed);
+    setLoose(target.loose);
+    setCompleted(target.completed);
+    setSelected((sel) => (sel && target.installed.includes(sel) ? sel : null));
+    setToast(direction === 'undo' ? 'Undone.' : 'Redone.');
+  }, [cancelDrag]);
+  const undo = useCallback(() => travel('undo'), [travel]);
+  const redo = useCallback(() => travel('redo'), [travel]);
 
   const changeView = (value: string) => {
     setView(value);
@@ -301,13 +339,19 @@ export default function BuildMode({ onModeChange }: { onModeChange: (mode: Mode)
   useEffect(() => {
     const keydown = (event: KeyboardEvent) => {
       if (event.target instanceof HTMLElement && (event.target.matches('input,textarea,button,[role="slider"]') || event.target.isContentEditable)) return;
+      if (event.ctrlKey || event.metaKey) {
+        const key = event.key.toLowerCase();
+        if (key === 'z') { event.preventDefault(); if (event.shiftKey) redo(); else undo(); }
+        else if (key === 'y') { event.preventDefault(); redo(); }
+        return;
+      }
       if (event.key === 'Escape') setFocusMode(false);
       if (event.key.toLowerCase() === 'r') reset();
       if (event.key.toLowerCase() === 'l') setLabels((old) => !old);
     };
     window.addEventListener('keydown', keydown);
     return () => window.removeEventListener('keydown', keydown);
-  }, [reset]);
+  }, [reset, undo, redo]);
 
   return (
     <div className={`lab-app lab-app--workbench ${focusMode ? 'focus-mode' : ''} ${dragging ? 'part-dragging' : ''}`}>
@@ -438,6 +482,8 @@ export default function BuildMode({ onModeChange }: { onModeChange: (mode: Mode)
                       Install {shortOf(next)} <ArrowRight size={15} />
                     </button>
                   )}
+                  <button key="undo" className="reset-button" onClick={undo} disabled={historySize.undo === 0} title="Undo (Ctrl+Z)" aria-label="Undo"><Undo2 size={16} /></button>
+                  <button key="redo" className="reset-button" onClick={redo} disabled={historySize.redo === 0} title="Redo (Ctrl+Y)" aria-label="Redo"><Redo2 size={16} /></button>
                   <button key="reset" className="reset-button" onClick={reset} title="Reset build (R)"><RotateCcw size={16} /><span>Reset</span></button>
                 </>
               )}

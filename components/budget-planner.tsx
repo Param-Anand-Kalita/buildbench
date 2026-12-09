@@ -8,7 +8,7 @@ import { useRememberedState } from '@/lib/remembered-state';
 import { AppHeader, ContextStrip, type Mode } from './app-header';
 
 /** A starting point with several hundred qualifying builds; the cheapest six-part build is a little under ₹67,000. */
-const DEFAULT_BUDGET = '1,00,000';
+const EXAMPLE_BUDGET = '1,00,000';
 const PAGE_SIZE = 20;
 const MAX_BUDGET = 10_000_000;
 const ALL_BUDGETS = Number.MAX_SAFE_INTEGER;
@@ -126,7 +126,7 @@ function ExcludedList({ excluded }: { excluded: ExcludedModel[] }) {
 }
 
 export default function BudgetPlanner({ onModeChange }: { onModeChange: (mode: Mode) => void }) {
-  const [text, setText] = useRememberedState('planner-budget', DEFAULT_BUDGET);
+  const [text, setText] = useRememberedState('planner-budget', '');
   const [wantedPage, setPage] = useRememberedState('planner-page', 1);
   const summary = useRef<HTMLOutputElement>(null);
   const budget = parseBudget(text);
@@ -163,10 +163,10 @@ export default function BudgetPlanner({ onModeChange }: { onModeChange: (mode: M
           <label className="plan-label" htmlFor="plan-budget">Budget</label>
           <div className={`plan-input${invalid ? ' plan-input--invalid' : ''}`}>
             <span aria-hidden="true">₹</span>
-            <input id="plan-budget" inputMode="numeric" autoComplete="off" placeholder="Enter your budget here" value={text} onChange={(event) => change(event.target.value)} aria-invalid={invalid} aria-describedby={invalid ? 'plan-budget-error' : undefined} />
+            <input id="plan-budget" inputMode="numeric" autoComplete="off" placeholder="Enter your budget in rupees" value={text} onChange={(event) => change(event.target.value)} aria-invalid={invalid} aria-describedby={invalid ? 'plan-budget-error' : undefined} />
             {text !== '' && <button type="button" className="icon-button" onClick={() => change('')} aria-label="Clear budget" title="Clear"><X size={16} aria-hidden="true" /></button>}
           </div>
-          {invalid && <p id="plan-budget-error" className="plan-error" role="alert">Enter a whole number of rupees between 1 and {MAX_BUDGET.toLocaleString('en-IN')}, for example {DEFAULT_BUDGET}.</p>}
+          {invalid && <p id="plan-budget-error" className="plan-error" role="alert">Enter a whole number of rupees between 1 and {MAX_BUDGET.toLocaleString('en-IN')}, for example {EXAMPLE_BUDGET}.</p>}
 
           <div className="plan-prices">
             <h2>What a total includes</h2>
